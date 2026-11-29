@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-117%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-64%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-45%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-8%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-118%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-65%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-45%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-8%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -33,6 +33,7 @@
 |:---:|:--------|:----------:|:--------:|:----:|
 | 2076 | [Process Restricted Friend Requests](problems/2076-Process-Restricted-Friend-Requests) | 🟥 Hard | `Java` | 2026-11-29 |
 | 1071 | [Greatest Common Divisor of Strings](problems/1071-Greatest-Common-Divisor-of-Strings) | 🟩 Easy | `Java` | 2026-11-29 |
+| 345 | [Reverse Vowels of a String](problems/0345-Reverse-Vowels-of-a-String) | 🟩 Easy | `Java` | 2026-11-29 |
 | 3947 | [Maximum Number of Items From Sale II](problems/3947-Maximum-Number-of-Items-From-Sale-II) | 🟧 Medium | `Java` | 2026-11-28 |
 | 2540 | [Minimum Common Value](problems/2540-Minimum-Common-Value) | 🟩 Easy | `Java` | 2026-11-28 |
 | 1768 | [Merge Strings Alternately](problems/1768-Merge-Strings-Alternately) | 🟩 Easy | `Java` | 2026-11-28 |
@@ -40,10 +41,9 @@
 | 541 | [Reverse String II](problems/0541-Reverse-String-II) | 🟩 Easy | `Java` | 2026-11-28 |
 | 287 | [Find the Duplicate Number](problems/0287-Find-the-Duplicate-Number) | 🟧 Medium | `Java` | 2026-11-28 |
 | 3946 | [Maximum Number of Items From Sale I](problems/3946-Maximum-Number-of-Items-From-Sale-I) | 🟧 Medium | `Java` | 2026-11-27 |
-| 1704 | [Determine if String Halves Are Alike](problems/1704-Determine-if-String-Halves-Are-Alike) | 🟩 Easy | `Java` | 2026-11-27 |
 
 <details>
-<summary><strong>🟩 Easy</strong> — 64 solved</summary>
+<summary><strong>🟩 Easy</strong> — 65 solved</summary>
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
@@ -56,6 +56,7 @@
 | 206 | [Reverse Linked List](problems/0206-Reverse-Linked-List) | 🟩 Easy | `Java` | 2026-10-31 |
 | 217 | [Contains Duplicate](problems/0217-Contains-Duplicate) | 🟩 Easy | `Java` | 2026-11-05 |
 | 234 | [Palindrome Linked List](problems/0234-Palindrome-Linked-List) | 🟩 Easy | `Java` | 2026-10-30 |
+| 345 | [Reverse Vowels of a String](problems/0345-Reverse-Vowels-of-a-String) | 🟩 Easy | `Java` | 2026-11-29 |
 | 387 | [First Unique Character in a String](problems/0387-First-Unique-Character-in-a-String) | 🟩 Easy | `Java` | 2026-10-24 |
 | 414 | [Third Maximum Number](problems/0414-Third-Maximum-Number) | 🟩 Easy | `Java` | 2026-11-05 |
 | 463 | [Island Perimeter](problems/0463-Island-Perimeter) | 🟩 Easy | `Java` | 2026-11-22 |
