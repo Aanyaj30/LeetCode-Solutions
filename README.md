@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-120%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-65%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-47%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-8%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-121%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-66%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-47%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-8%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -31,6 +31,7 @@
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
+| 1389 | [Create Target Array in the Given Order](problems/1389-Create-Target-Array-in-the-Given-Order) | 🟩 Easy | `Java` | 2026-11-30 |
 | 1357 | [Apply Discount Every n Orders](problems/1357-Apply-Discount-Every-n-Orders) | 🟧 Medium | `Java` | 2026-11-30 |
 | 2076 | [Process Restricted Friend Requests](problems/2076-Process-Restricted-Friend-Requests) | 🟥 Hard | `Java` | 2026-11-29 |
 | 1071 | [Greatest Common Divisor of Strings](problems/1071-Greatest-Common-Divisor-of-Strings) | 🟩 Easy | `Java` | 2026-11-29 |
@@ -40,10 +41,9 @@
 | 2540 | [Minimum Common Value](problems/2540-Minimum-Common-Value) | 🟩 Easy | `Java` | 2026-11-28 |
 | 1768 | [Merge Strings Alternately](problems/1768-Merge-Strings-Alternately) | 🟩 Easy | `Java` | 2026-11-28 |
 | 605 | [Can Place Flowers](problems/0605-Can-Place-Flowers) | 🟩 Easy | `Java` | 2026-11-28 |
-| 541 | [Reverse String II](problems/0541-Reverse-String-II) | 🟩 Easy | `Java` | 2026-11-28 |
 
 <details>
-<summary><strong>🟩 Easy</strong> — 65 solved</summary>
+<summary><strong>🟩 Easy</strong> — 66 solved</summary>
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
@@ -77,6 +77,7 @@
 | 1295 | [Find Numbers with Even Number of Digits](problems/1295-Find-Numbers-with-Even-Number-of-Digits) | 🟩 Easy | `Java` | 2026-11-27 |
 | 1304 | [Find N Unique Integers Sum up to Zero](problems/1304-Find-N-Unique-Integers-Sum-up-to-Zero) | 🟩 Easy | `Java` | 2026-11-27 |
 | 1385 | [Find the Distance Value Between Two Arrays](problems/1385-Find-the-Distance-Value-Between-Two-Arrays) | 🟩 Easy | `Java` | 2026-11-05 |
+| 1389 | [Create Target Array in the Given Order](problems/1389-Create-Target-Array-in-the-Given-Order) | 🟩 Easy | `Java` | 2026-11-30 |
 | 1431 | [Kids With the Greatest Number of Candies](problems/1431-Kids-With-the-Greatest-Number-of-Candies) | 🟩 Easy | `Java` | 2026-10-24 |
 | 1464 | [Maximum Product of Two Elements in an Array](problems/1464-Maximum-Product-of-Two-Elements-in-an-Array) | 🟩 Easy | `Java` | 2026-11-03 |
 | 1470 | [Shuffle the Array](problems/1470-Shuffle-the-Array) | 🟩 Easy | `Java` | 2026-11-03 |
