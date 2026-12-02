@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-127%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-69%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-50%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-8%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-128%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-70%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-50%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-8%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -32,6 +32,7 @@
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
 | 1202 | [Smallest String With Swaps](problems/1202-Smallest-String-With-Swaps) | 🟧 Medium | `Java` | 2026-12-02 |
+| 628 | [Maximum Product of Three Numbers](problems/0628-Maximum-Product-of-Three-Numbers) | 🟩 Easy | `Java` | 2026-12-02 |
 | 342 | [Power of Four](problems/0342-Power-of-Four) | 🟩 Easy | `Java` | 2026-12-02 |
 | 292 | [Nim Game](problems/0292-Nim-Game) | 🟩 Easy | `Java` | 2026-12-02 |
 | 258 | [Add Digits](problems/0258-Add-Digits) | 🟩 Easy | `Java` | 2026-12-02 |
@@ -40,10 +41,9 @@
 | 1389 | [Create Target Array in the Given Order](problems/1389-Create-Target-Array-in-the-Given-Order) | 🟩 Easy | `Java` | 2026-11-30 |
 | 1357 | [Apply Discount Every n Orders](problems/1357-Apply-Discount-Every-n-Orders) | 🟧 Medium | `Java` | 2026-11-30 |
 | 2076 | [Process Restricted Friend Requests](problems/2076-Process-Restricted-Friend-Requests) | 🟥 Hard | `Java` | 2026-11-29 |
-| 1071 | [Greatest Common Divisor of Strings](problems/1071-Greatest-Common-Divisor-of-Strings) | 🟩 Easy | `Java` | 2026-11-29 |
 
 <details>
-<summary><strong>🟩 Easy</strong> — 69 solved</summary>
+<summary><strong>🟩 Easy</strong> — 70 solved</summary>
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
@@ -68,6 +68,7 @@
 | 520 | [Detect Capital](problems/0520-Detect-Capital) | 🟩 Easy | `Java` | 2026-11-22 |
 | 541 | [Reverse String II](problems/0541-Reverse-String-II) | 🟩 Easy | `Java` | 2026-11-28 |
 | 605 | [Can Place Flowers](problems/0605-Can-Place-Flowers) | 🟩 Easy | `Java` | 2026-11-28 |
+| 628 | [Maximum Product of Three Numbers](problems/0628-Maximum-Product-of-Three-Numbers) | 🟩 Easy | `Java` | 2026-12-02 |
 | 682 | [Baseball Game](problems/0682-Baseball-Game) | 🟩 Easy | `Java` | 2026-11-15 |
 | 728 | [Self Dividing Numbers](problems/0728-Self-Dividing-Numbers) | 🟩 Easy | `Java` | 2026-11-22 |
 | 771 | [Jewels and Stones](problems/0771-Jewels-and-Stones) | 🟩 Easy | `Java` | 2026-11-22 |
