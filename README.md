@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-130%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-71%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-51%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-8%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-131%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-71%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-52%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-8%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -37,10 +37,10 @@
 | 342 | [Power of Four](problems/0342-Power-of-Four) | 🟩 Easy | `Java` | 2026-12-02 |
 | 292 | [Nim Game](problems/0292-Nim-Game) | 🟩 Easy | `Java` | 2026-12-02 |
 | 258 | [Add Digits](problems/0258-Add-Digits) | 🟩 Easy | `Java` | 2026-12-02 |
+| 167 | [Two Sum II - Input Array Is Sorted](problems/0167-Two-Sum-II---Input-Array-Is-Sorted) | 🟧 Medium | `Java` | 2026-12-02 |
 | 7 | [Reverse Integer](problems/0007-Reverse-Integer) | 🟧 Medium | `Java` | 2026-12-02 |
 | 1814 | [Count Nice Pairs in an Array](problems/1814-Count-Nice-Pairs-in-an-Array) | 🟧 Medium | `Java` | 2026-12-01 |
 | 1201 | [Ugly Number III](problems/1201-Ugly-Number-III) | 🟧 Medium | `Java` | 2026-12-01 |
-| 1389 | [Create Target Array in the Given Order](problems/1389-Create-Target-Array-in-the-Given-Order) | 🟩 Easy | `Java` | 2026-11-30 |
 
 <details>
 <summary><strong>🟩 Easy</strong> — 71 solved</summary>
@@ -122,7 +122,7 @@
 </details>
 
 <details>
-<summary><strong>🟧 Medium</strong> — 51 solved</summary>
+<summary><strong>🟧 Medium</strong> — 52 solved</summary>
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
@@ -144,6 +144,7 @@
 | 151 | [Reverse Words in a String](problems/0151-Reverse-Words-in-a-String) | 🟧 Medium | `Java` | 2026-11-29 |
 | 155 | [Min Stack](problems/0155-Min-Stack) | 🟧 Medium | `Java` | 2026-11-17 |
 | 162 | [Find Peak Element](problems/0162-Find-Peak-Element) | 🟧 Medium | `Java` | 2026-10-24 |
+| 167 | [Two Sum II - Input Array Is Sorted](problems/0167-Two-Sum-II---Input-Array-Is-Sorted) | 🟧 Medium | `Java` | 2026-12-02 |
 | 209 | [Minimum Size Subarray Sum](problems/0209-Minimum-Size-Subarray-Sum) | 🟧 Medium | `Java` | 2026-10-11 |
 | 237 | [Delete Node in a Linked List](problems/0237-Delete-Node-in-a-Linked-List) | 🟧 Medium | `Java` | 2026-10-31 |
 | 287 | [Find the Duplicate Number](problems/0287-Find-the-Duplicate-Number) | 🟧 Medium | `Java` | 2026-11-28 |
