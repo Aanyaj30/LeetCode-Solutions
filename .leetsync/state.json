@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1796194654788,
+  "updatedAt": 1796194736405,
   "devices": {
     "909f4060-5ab6-4314-8218-64d03006d46d": {
-      "lastSeen": 1796194654154
+      "lastSeen": 1796194735792
     }
   },
   "problems": {
@@ -25,7 +25,7 @@
         "Recursion"
       ],
       "title": "Add Two Numbers",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "3": {
       "attempts": 2,
@@ -45,7 +45,7 @@
         "Sliding Window"
       ],
       "title": "Longest Substring Without Repeating Characters",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "19": {
       "attempts": 1,
@@ -64,7 +64,7 @@
         "Two Pointers"
       ],
       "title": "Remove Nth Node From End of List",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "20": {
       "attempts": 4,
@@ -84,7 +84,7 @@
         "Bracket Sequences"
       ],
       "title": "Valid Parentheses",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "21": {
       "attempts": 2,
@@ -103,7 +103,7 @@
         "Recursion"
       ],
       "title": "Merge Two Sorted Lists",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "24": {
       "attempts": 1,
@@ -122,7 +122,7 @@
         "Recursion"
       ],
       "title": "Swap Nodes in Pairs",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "34": {
       "attempts": 1,
@@ -141,7 +141,7 @@
         "Binary Search"
       ],
       "title": "Find First and Last Position of Element in Sorted Array",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "53": {
       "attempts": 2,
@@ -161,7 +161,7 @@
         "Dynamic Programming"
       ],
       "title": "Maximum Subarray",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "56": {
       "attempts": 1,
@@ -181,7 +181,7 @@
         "Quicksort"
       ],
       "title": "Merge Intervals",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "57": {
       "attempts": 1,
@@ -199,7 +199,7 @@
         "Array"
       ],
       "title": "Insert Interval",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "74": {
       "attempts": 1,
@@ -219,7 +219,7 @@
         "Matrix"
       ],
       "title": "Search a 2D Matrix",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "82": {
       "attempts": 2,
@@ -238,7 +238,7 @@
         "Two Pointers"
       ],
       "title": "Remove Duplicates from Sorted List II",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "83": {
       "attempts": 1,
@@ -256,7 +256,7 @@
         "Linked List"
       ],
       "title": "Remove Duplicates from Sorted List",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "92": {
       "attempts": 1,
@@ -274,7 +274,7 @@
         "Linked List"
       ],
       "title": "Reverse Linked List II",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "141": {
       "attempts": 2,
@@ -295,7 +295,7 @@
         "Floyd's Cycle Finding Algorithm"
       ],
       "title": "Linked List Cycle",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "142": {
       "attempts": 1,
@@ -316,7 +316,7 @@
         "Floyd's Cycle Finding Algorithm"
       ],
       "title": "Linked List Cycle II",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "143": {
       "attempts": 2,
@@ -337,7 +337,7 @@
         "Recursion"
       ],
       "title": "Reorder List",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "148": {
       "attempts": 1,
@@ -359,7 +359,7 @@
         "Merge Sort"
       ],
       "title": "Sort List",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "151": {
       "attempts": 2,
@@ -378,7 +378,7 @@
         "String"
       ],
       "title": "Reverse Words in a String",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "155": {
       "attempts": 1,
@@ -397,7 +397,7 @@
         "Design"
       ],
       "title": "Min Stack",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "160": {
       "attempts": 2,
@@ -417,7 +417,7 @@
         "Two Pointers"
       ],
       "title": "Intersection of Two Linked Lists",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "162": {
       "attempts": 1,
@@ -436,7 +436,7 @@
         "Binary Search"
       ],
       "title": "Find Peak Element",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "203": {
       "attempts": 1,
@@ -455,7 +455,7 @@
         "Recursion"
       ],
       "title": "Remove Linked List Elements",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "206": {
       "attempts": 1,
@@ -474,7 +474,7 @@
         "Recursion"
       ],
       "title": "Reverse Linked List",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "209": {
       "attempts": 1,
@@ -495,7 +495,7 @@
         "Prefix Sum"
       ],
       "title": "Minimum Size Subarray Sum",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "217": {
       "attempts": 2,
@@ -515,7 +515,7 @@
         "Sorting"
       ],
       "title": "Contains Duplicate",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "234": {
       "attempts": 1,
@@ -536,7 +536,7 @@
         "Recursion"
       ],
       "title": "Palindrome Linked List",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "237": {
       "attempts": 1,
@@ -554,7 +554,7 @@
         "Linked List"
       ],
       "title": "Delete Node in a Linked List",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "287": {
       "attempts": 2,
@@ -577,7 +577,7 @@
         "Floyd's Cycle Finding Algorithm"
       ],
       "title": "Find the Duplicate Number",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "345": {
       "attempts": 3,
@@ -596,7 +596,7 @@
         "String"
       ],
       "title": "Reverse Vowels of a String",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "387": {
       "attempts": 1,
@@ -617,7 +617,7 @@
         "Counting"
       ],
       "title": "First Unique Character in a String",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "414": {
       "attempts": 2,
@@ -636,7 +636,7 @@
         "Sorting"
       ],
       "title": "Third Maximum Number",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "442": {
       "attempts": 2,
@@ -656,7 +656,7 @@
         "Sorting"
       ],
       "title": "Find All Duplicates in an Array",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "445": {
       "attempts": 1,
@@ -676,7 +676,7 @@
         "Stack"
       ],
       "title": "Add Two Numbers II",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "453": {
       "attempts": 1,
@@ -695,7 +695,7 @@
         "Math"
       ],
       "title": "Minimum Moves to Equal Array Elements",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "462": {
       "attempts": 1,
@@ -715,7 +715,7 @@
         "Sorting"
       ],
       "title": "Minimum Moves to Equal Array Elements II",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "463": {
       "attempts": 2,
@@ -736,7 +736,7 @@
         "Matrix"
       ],
       "title": "Island Perimeter",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "496": {
       "attempts": 1,
@@ -757,7 +757,7 @@
         "Monotonic Stack"
       ],
       "title": "Next Greater Element I",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "503": {
       "attempts": 1,
@@ -777,7 +777,7 @@
         "Monotonic Stack"
       ],
       "title": "Next Greater Element II",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "509": {
       "attempts": 2,
@@ -798,7 +798,7 @@
         "Memoization"
       ],
       "title": "Fibonacci Number",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "520": {
       "attempts": 1,
@@ -816,7 +816,7 @@
         "String"
       ],
       "title": "Detect Capital",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "541": {
       "attempts": 1,
@@ -835,7 +835,7 @@
         "String"
       ],
       "title": "Reverse String II",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "605": {
       "attempts": 1,
@@ -854,7 +854,7 @@
         "Greedy"
       ],
       "title": "Can Place Flowers",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "682": {
       "attempts": 2,
@@ -874,7 +874,7 @@
         "Simulation"
       ],
       "title": "Baseball Game",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "728": {
       "attempts": 2,
@@ -892,7 +892,7 @@
         "Math"
       ],
       "title": "Self Dividing Numbers",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "739": {
       "attempts": 2,
@@ -912,7 +912,7 @@
         "Monotonic Stack"
       ],
       "title": "Daily Temperatures",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "771": {
       "attempts": 1,
@@ -931,7 +931,7 @@
         "String"
       ],
       "title": "Jewels and Stones",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "832": {
       "attempts": 2,
@@ -953,7 +953,7 @@
         "Simulation"
       ],
       "title": "Flipping an Image",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "875": {
       "attempts": 3,
@@ -972,7 +972,7 @@
         "Binary Search"
       ],
       "title": "Koko Eating Bananas",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "876": {
       "attempts": 1,
@@ -991,7 +991,7 @@
         "Two Pointers"
       ],
       "title": "Middle of the Linked List",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "905": {
       "attempts": 2,
@@ -1011,7 +1011,7 @@
         "Sorting"
       ],
       "title": "Sort Array By Parity",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "921": {
       "attempts": 3,
@@ -1032,7 +1032,7 @@
         "Bracket Sequences"
       ],
       "title": "Minimum Add to Make Parentheses Valid",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "1011": {
       "attempts": 1,
@@ -1051,7 +1051,7 @@
         "Binary Search"
       ],
       "title": "Capacity To Ship Packages Within D Days",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "1047": {
       "attempts": 1,
@@ -1070,7 +1070,7 @@
         "Stack"
       ],
       "title": "Remove All Adjacent Duplicates In String",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "1071": {
       "attempts": 1,
@@ -1091,7 +1091,7 @@
         "Greatest Common Divisor"
       ],
       "title": "Greatest Common Divisor of Strings",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "1095": {
       "attempts": 2,
@@ -1112,7 +1112,7 @@
         "Ternary Search"
       ],
       "title": "Find in Mountain Array",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "1201": {
       "attempts": 2,
@@ -1137,7 +1137,7 @@
         "Inclusion-Exclusion Principle"
       ],
       "title": "Ugly Number III",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "1202": {
       "attempts": 1,
@@ -1161,7 +1161,7 @@
         "Sorting"
       ],
       "title": "Smallest String With Swaps",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "1281": {
       "attempts": 1,
@@ -1179,7 +1179,7 @@
         "Math"
       ],
       "title": "Subtract the Product and Sum of Digits of an Integer",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "1295": {
       "attempts": 2,
@@ -1198,7 +1198,7 @@
         "Math"
       ],
       "title": "Find Numbers with Even Number of Digits",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "1304": {
       "attempts": 2,
@@ -1217,7 +1217,7 @@
         "Math"
       ],
       "title": "Find N Unique Integers Sum up to Zero",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "1343": {
       "attempts": 1,
@@ -1236,7 +1236,7 @@
         "Sliding Window"
       ],
       "title": "Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "1352": {
       "attempts": 1,
@@ -1258,7 +1258,7 @@
         "Prefix Sum"
       ],
       "title": "Product of the Last K Numbers",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "1357": {
       "attempts": 1,
@@ -1278,7 +1278,7 @@
         "Design"
       ],
       "title": "Apply Discount Every n Orders",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "1385": {
       "attempts": 3,
@@ -1299,7 +1299,7 @@
         "Sorting"
       ],
       "title": "Find the Distance Value Between Two Arrays",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "1389": {
       "attempts": 2,
@@ -1318,7 +1318,7 @@
         "Simulation"
       ],
       "title": "Create Target Array in the Given Order",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "1431": {
       "attempts": 1,
@@ -1336,7 +1336,7 @@
         "Array"
       ],
       "title": "Kids With the Greatest Number of Candies",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "1456": {
       "attempts": 1,
@@ -1355,7 +1355,7 @@
         "Sliding Window"
       ],
       "title": "Maximum Number of Vowels in a Substring of Given Length",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "1464": {
       "attempts": 3,
@@ -1375,7 +1375,7 @@
         "Heap (Priority Queue)"
       ],
       "title": "Maximum Product of Two Elements in an Array",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "1470": {
       "attempts": 1,
@@ -1393,7 +1393,7 @@
         "Array"
       ],
       "title": "Shuffle the Array",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "1480": {
       "attempts": 1,
@@ -1412,7 +1412,7 @@
         "Prefix Sum"
       ],
       "title": "Running Sum of 1d Array",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "1512": {
       "attempts": 2,
@@ -1433,7 +1433,7 @@
         "Counting"
       ],
       "title": "Number of Good Pairs",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "1524": {
       "attempts": 1,
@@ -1454,7 +1454,7 @@
         "Prefix Sum"
       ],
       "title": "Number of Sub-arrays With Odd Sum",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "1572": {
       "attempts": 1,
@@ -1473,7 +1473,7 @@
         "Matrix"
       ],
       "title": "Matrix Diagonal Sum",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "1606": {
       "attempts": 1,
@@ -1494,7 +1494,7 @@
         "Ordered Set"
       ],
       "title": "Find Servers That Handled Most Number of Requests",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "1669": {
       "attempts": 1,
@@ -1512,7 +1512,7 @@
         "Linked List"
       ],
       "title": "Merge In Between Linked Lists",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "1704": {
       "attempts": 2,
@@ -1531,7 +1531,7 @@
         "Counting"
       ],
       "title": "Determine if String Halves Are Alike",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "1768": {
       "attempts": 1,
@@ -1550,7 +1550,7 @@
         "String"
       ],
       "title": "Merge Strings Alternately",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "1814": {
       "attempts": 3,
@@ -1571,7 +1571,7 @@
         "Counting"
       ],
       "title": "Count Nice Pairs in an Array",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "1832": {
       "attempts": 1,
@@ -1590,7 +1590,7 @@
         "String"
       ],
       "title": "Check if the Sentence Is Pangram",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "1870": {
       "attempts": 1,
@@ -1609,7 +1609,7 @@
         "Binary Search"
       ],
       "title": "Minimum Speed to Arrive on Time",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "1876": {
       "attempts": 1,
@@ -1630,7 +1630,7 @@
         "Counting"
       ],
       "title": "Substrings of Size Three with Distinct Characters",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "1882": {
       "attempts": 3,
@@ -1649,7 +1649,7 @@
         "Heap (Priority Queue)"
       ],
       "title": "Process Tasks Using Servers",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "1929": {
       "attempts": 1,
@@ -1668,7 +1668,7 @@
         "Simulation"
       ],
       "title": "Concatenation of Array",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "2011": {
       "attempts": 1,
@@ -1688,7 +1688,7 @@
         "Simulation"
       ],
       "title": "Final Value of Variable After Performing Operations",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "2027": {
       "attempts": 2,
@@ -1707,7 +1707,7 @@
         "Greedy"
       ],
       "title": "Minimum Moves to Convert String",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "2076": {
       "attempts": 1,
@@ -1726,7 +1726,7 @@
         "Graph Theory"
       ],
       "title": "Process Restricted Friend Requests",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "2095": {
       "attempts": 1,
@@ -1745,7 +1745,7 @@
         "Two Pointers"
       ],
       "title": "Delete the Middle Node of a Linked List",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "2124": {
       "attempts": 1,
@@ -1763,7 +1763,7 @@
         "String"
       ],
       "title": "Check if All A's Appears Before All B's",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "2169": {
       "attempts": 2,
@@ -1782,7 +1782,7 @@
         "Simulation"
       ],
       "title": "Count Operations to Obtain Zero",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "2185": {
       "attempts": 2,
@@ -1802,7 +1802,7 @@
         "String Matching"
       ],
       "title": "Counting Words With a Given Prefix",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "2235": {
       "attempts": 1,
@@ -1820,7 +1820,7 @@
         "Math"
       ],
       "title": "Add Two Integers",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "2243": {
       "attempts": 1,
@@ -1839,7 +1839,7 @@
         "Simulation"
       ],
       "title": "Calculate Digit Sum of a String",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "2351": {
       "attempts": 1,
@@ -1860,7 +1860,7 @@
         "Counting"
       ],
       "title": "First Letter to Appear Twice",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "2413": {
       "attempts": 1,
@@ -1879,7 +1879,7 @@
         "Number Theory"
       ],
       "title": "Smallest Even Multiple",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "2469": {
       "attempts": 1,
@@ -1897,7 +1897,7 @@
         "Math"
       ],
       "title": "Convert the Temperature",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "2540": {
       "attempts": 2,
@@ -1918,7 +1918,7 @@
         "Binary Search"
       ],
       "title": "Minimum Common Value",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "2567": {
       "attempts": 1,
@@ -1938,7 +1938,7 @@
         "Sorting"
       ],
       "title": "Minimum Score by Changing Two Elements",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "2652": {
       "attempts": 2,
@@ -1956,7 +1956,7 @@
         "Math"
       ],
       "title": "Sum Multiples",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "2747": {
       "attempts": 1,
@@ -1977,7 +1977,7 @@
         "Sorting"
       ],
       "title": "Count Zero Request Servers",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "2798": {
       "attempts": 1,
@@ -1995,7 +1995,7 @@
         "Array"
       ],
       "title": "Number of Employees Who Met the Target",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "2894": {
       "attempts": 2,
@@ -2013,7 +2013,7 @@
         "Math"
       ],
       "title": "Divisible and Non-divisible Sums Difference",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "2911": {
       "attempts": 1,
@@ -2033,7 +2033,7 @@
         "Dynamic Programming"
       ],
       "title": "Minimum Changes to Make K Semi-palindromes",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "2914": {
       "attempts": 1,
@@ -2051,7 +2051,7 @@
         "String"
       ],
       "title": "Minimum Number of Changes to Make Binary String Beautiful",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "2942": {
       "attempts": 1,
@@ -2070,7 +2070,7 @@
         "String"
       ],
       "title": "Find Words Containing Character",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "2958": {
       "attempts": 1,
@@ -2090,7 +2090,7 @@
         "Sliding Window"
       ],
       "title": "Length of Longest Subarray With at Most K Frequency",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "3041": {
       "attempts": 1,
@@ -2110,7 +2110,7 @@
         "Sorting"
       ],
       "title": "Maximize Consecutive Elements in an Array After Modification",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "3090": {
       "attempts": 1,
@@ -2130,7 +2130,7 @@
         "Sliding Window"
       ],
       "title": "Maximum Length Substring With Two Occurrences",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "3099": {
       "attempts": 1,
@@ -2148,7 +2148,7 @@
         "Math"
       ],
       "title": "Harshad Number",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "3105": {
       "attempts": 1,
@@ -2166,7 +2166,7 @@
         "Array"
       ],
       "title": "Longest Strictly Increasing or Strictly Decreasing Subarray",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "3330": {
       "attempts": 1,
@@ -2184,7 +2184,7 @@
         "String"
       ],
       "title": "Find the Original Typed String I",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "3331": {
       "attempts": 1,
@@ -2206,7 +2206,7 @@
         "Depth-First Search"
       ],
       "title": "Find Subtree Sizes After Changes",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "3360": {
       "attempts": 1,
@@ -2225,7 +2225,7 @@
         "Simulation"
       ],
       "title": "Stone Removal Game",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "3364": {
       "attempts": 2,
@@ -2245,7 +2245,7 @@
         "Prefix Sum"
       ],
       "title": "Minimum Positive Sum Subarray ",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "3411": {
       "attempts": 1,
@@ -2267,7 +2267,7 @@
         "Number Theory"
       ],
       "title": "Maximum Subarray With Equal Products",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "3420": {
       "attempts": 2,
@@ -2291,7 +2291,7 @@
         "Monotonic Queue"
       ],
       "title": "Count Non-Decreasing Subarrays After K Operations",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "3498": {
       "attempts": 2,
@@ -2310,7 +2310,7 @@
         "Simulation"
       ],
       "title": "Reverse Degree of a String",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "3505": {
       "attempts": 1,
@@ -2333,7 +2333,7 @@
         "Heap (Priority Queue)"
       ],
       "title": "Minimum Operations to Make Elements Within K Subarrays Equal",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "3693": {
       "attempts": 1,
@@ -2352,7 +2352,7 @@
         "Dynamic Programming"
       ],
       "title": "Climbing Stairs II",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "3736": {
       "attempts": 2,
@@ -2371,7 +2371,7 @@
         "Math"
       ],
       "title": "Minimum Moves to Equal Array Elements III",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "3789": {
       "attempts": 1,
@@ -2390,7 +2390,7 @@
         "Greedy"
       ],
       "title": "Minimum Cost to Acquire Required Items",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "3934": {
       "attempts": 1,
@@ -2413,7 +2413,7 @@
         "Hash Function"
       ],
       "title": "Smallest Unique Subarray",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "3946": {
       "attempts": 1,
@@ -2433,7 +2433,7 @@
         "Greedy"
       ],
       "title": "Maximum Number of Items From Sale I",
-      "at": 1796194654154
+      "at": 1796194735792
     },
     "3947": {
       "attempts": 1,
@@ -2454,7 +2454,7 @@
         "Heap (Priority Queue)"
       ],
       "title": "Maximum Number of Items From Sale II",
-      "at": 1796194654154
+      "at": 1796194735792
     }
   },
   "achievements": {
