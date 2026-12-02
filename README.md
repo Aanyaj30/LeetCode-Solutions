@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-129%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-71%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-50%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-8%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-130%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-71%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-51%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-8%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -37,10 +37,10 @@
 | 342 | [Power of Four](problems/0342-Power-of-Four) | 🟩 Easy | `Java` | 2026-12-02 |
 | 292 | [Nim Game](problems/0292-Nim-Game) | 🟩 Easy | `Java` | 2026-12-02 |
 | 258 | [Add Digits](problems/0258-Add-Digits) | 🟩 Easy | `Java` | 2026-12-02 |
+| 7 | [Reverse Integer](problems/0007-Reverse-Integer) | 🟧 Medium | `Java` | 2026-12-02 |
 | 1814 | [Count Nice Pairs in an Array](problems/1814-Count-Nice-Pairs-in-an-Array) | 🟧 Medium | `Java` | 2026-12-01 |
 | 1201 | [Ugly Number III](problems/1201-Ugly-Number-III) | 🟧 Medium | `Java` | 2026-12-01 |
 | 1389 | [Create Target Array in the Given Order](problems/1389-Create-Target-Array-in-the-Given-Order) | 🟩 Easy | `Java` | 2026-11-30 |
-| 1357 | [Apply Discount Every n Orders](problems/1357-Apply-Discount-Every-n-Orders) | 🟧 Medium | `Java` | 2026-11-30 |
 
 <details>
 <summary><strong>🟩 Easy</strong> — 71 solved</summary>
@@ -122,12 +122,13 @@
 </details>
 
 <details>
-<summary><strong>🟧 Medium</strong> — 50 solved</summary>
+<summary><strong>🟧 Medium</strong> — 51 solved</summary>
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
 | 2 | [Add Two Numbers](problems/0002-Add-Two-Numbers) | 🟧 Medium | `Java` | 2026-10-31 |
 | 3 | [Longest Substring Without Repeating Characters](problems/0003-Longest-Substring-Without-Repeating-Characters) | 🟧 Medium | `Java` | 2026-10-11 |
+| 7 | [Reverse Integer](problems/0007-Reverse-Integer) | 🟧 Medium | `Java` | 2026-12-02 |
 | 19 | [Remove Nth Node From End of List](problems/0019-Remove-Nth-Node-From-End-of-List) | 🟧 Medium | `Java` | 2026-10-30 |
 | 24 | [Swap Nodes in Pairs](problems/0024-Swap-Nodes-in-Pairs) | 🟧 Medium | `Java` | 2026-10-31 |
 | 34 | [Find First and Last Position of Element in Sorted Array](problems/0034-Find-First-and-Last-Position-of-Element-in-Sorted-Array) | 🟧 Medium | `Java` | 2026-10-25 |
