@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-131%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-71%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-52%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-8%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-132%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-72%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-52%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-8%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -31,6 +31,7 @@
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
+| 977 | [Squares of a Sorted Array](problems/0977-Squares-of-a-Sorted-Array) | 🟩 Easy | `Java` | 2026-12-03 |
 | 1232 | [Check If It Is a Straight Line](problems/1232-Check-If-It-Is-a-Straight-Line) | 🟩 Easy | `Java` | 2026-12-02 |
 | 1202 | [Smallest String With Swaps](problems/1202-Smallest-String-With-Swaps) | 🟧 Medium | `Java` | 2026-12-02 |
 | 628 | [Maximum Product of Three Numbers](problems/0628-Maximum-Product-of-Three-Numbers) | 🟩 Easy | `Java` | 2026-12-02 |
@@ -40,10 +41,9 @@
 | 167 | [Two Sum II - Input Array Is Sorted](problems/0167-Two-Sum-II---Input-Array-Is-Sorted) | 🟧 Medium | `Java` | 2026-12-02 |
 | 7 | [Reverse Integer](problems/0007-Reverse-Integer) | 🟧 Medium | `Java` | 2026-12-02 |
 | 1814 | [Count Nice Pairs in an Array](problems/1814-Count-Nice-Pairs-in-an-Array) | 🟧 Medium | `Java` | 2026-12-01 |
-| 1201 | [Ugly Number III](problems/1201-Ugly-Number-III) | 🟧 Medium | `Java` | 2026-12-01 |
 
 <details>
-<summary><strong>🟩 Easy</strong> — 71 solved</summary>
+<summary><strong>🟩 Easy</strong> — 72 solved</summary>
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
@@ -75,6 +75,7 @@
 | 832 | [Flipping an Image](problems/0832-Flipping-an-Image) | 🟩 Easy | `Java` | 2026-11-24 |
 | 876 | [Middle of the Linked List](problems/0876-Middle-of-the-Linked-List) | 🟩 Easy | `Java` | 2026-10-31 |
 | 905 | [Sort Array By Parity](problems/0905-Sort-Array-By-Parity) | 🟩 Easy | `Java` | 2026-11-24 |
+| 977 | [Squares of a Sorted Array](problems/0977-Squares-of-a-Sorted-Array) | 🟩 Easy | `Java` | 2026-12-03 |
 | 1047 | [Remove All Adjacent Duplicates In String](problems/1047-Remove-All-Adjacent-Duplicates-In-String) | 🟩 Easy | `Java` | 2026-11-17 |
 | 1071 | [Greatest Common Divisor of Strings](problems/1071-Greatest-Common-Divisor-of-Strings) | 🟩 Easy | `Java` | 2026-11-29 |
 | 1232 | [Check If It Is a Straight Line](problems/1232-Check-If-It-Is-a-Straight-Line) | 🟩 Easy | `Java` | 2026-12-02 |
