@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-137%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-74%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-54%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-9%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-138%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-75%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-54%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-9%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -36,14 +36,14 @@
 | 763 | [Partition Labels](problems/0763-Partition-Labels) | 🟧 Medium | `Java` | 2026-12-03 |
 | 443 | [String Compression](problems/0443-String-Compression) | 🟧 Medium | `Java` | 2026-12-03 |
 | 344 | [Reverse String](problems/0344-Reverse-String) | 🟩 Easy | `Java` | 2026-12-03 |
+| 283 | [Move Zeroes](problems/0283-Move-Zeroes) | 🟩 Easy | `Java` | 2026-12-03 |
 | 88 | [Merge Sorted Array](problems/0088-Merge-Sorted-Array) | 🟩 Easy | `Java` | 2026-12-03 |
 | 1232 | [Check If It Is a Straight Line](problems/1232-Check-If-It-Is-a-Straight-Line) | 🟩 Easy | `Java` | 2026-12-02 |
 | 1202 | [Smallest String With Swaps](problems/1202-Smallest-String-With-Swaps) | 🟧 Medium | `Java` | 2026-12-02 |
 | 628 | [Maximum Product of Three Numbers](problems/0628-Maximum-Product-of-Three-Numbers) | 🟩 Easy | `Java` | 2026-12-02 |
-| 342 | [Power of Four](problems/0342-Power-of-Four) | 🟩 Easy | `Java` | 2026-12-02 |
 
 <details>
-<summary><strong>🟩 Easy</strong> — 74 solved</summary>
+<summary><strong>🟩 Easy</strong> — 75 solved</summary>
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
@@ -58,6 +58,7 @@
 | 217 | [Contains Duplicate](problems/0217-Contains-Duplicate) | 🟩 Easy | `Java` | 2026-11-05 |
 | 234 | [Palindrome Linked List](problems/0234-Palindrome-Linked-List) | 🟩 Easy | `Java` | 2026-10-30 |
 | 258 | [Add Digits](problems/0258-Add-Digits) | 🟩 Easy | `Java` | 2026-12-02 |
+| 283 | [Move Zeroes](problems/0283-Move-Zeroes) | 🟩 Easy | `Java` | 2026-12-03 |
 | 292 | [Nim Game](problems/0292-Nim-Game) | 🟩 Easy | `Java` | 2026-12-02 |
 | 342 | [Power of Four](problems/0342-Power-of-Four) | 🟩 Easy | `Java` | 2026-12-02 |
 | 344 | [Reverse String](problems/0344-Reverse-String) | 🟩 Easy | `Java` | 2026-12-03 |
