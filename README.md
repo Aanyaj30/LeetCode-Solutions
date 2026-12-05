@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-144%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-80%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-55%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-9%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-145%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-80%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-56%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-9%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -31,6 +31,7 @@
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
+| 3561 | [Resulting String After Adjacent Removals](problems/3561-Resulting-String-After-Adjacent-Removals) | 🟧 Medium | `Java` | 2026-12-05 |
 | 3884 | [First Matching Character From Both Ends](problems/3884-First-Matching-Character-From-Both-Ends) | 🟩 Easy | `Java` | 2026-12-04 |
 | 145 | [Binary Tree Postorder Traversal](problems/0145-Binary-Tree-Postorder-Traversal) | 🟩 Easy | `Java` | 2026-12-04 |
 | 144 | [Binary Tree Preorder Traversal](problems/0144-Binary-Tree-Preorder-Traversal) | 🟩 Easy | `Java` | 2026-12-04 |
@@ -40,7 +41,6 @@
 | 763 | [Partition Labels](problems/0763-Partition-Labels) | 🟧 Medium | `Java` | 2026-12-03 |
 | 443 | [String Compression](problems/0443-String-Compression) | 🟧 Medium | `Java` | 2026-12-03 |
 | 344 | [Reverse String](problems/0344-Reverse-String) | 🟩 Easy | `Java` | 2026-12-03 |
-| 283 | [Move Zeroes](problems/0283-Move-Zeroes) | 🟩 Easy | `Java` | 2026-12-03 |
 
 <details>
 <summary><strong>🟩 Easy</strong> — 80 solved</summary>
@@ -131,7 +131,7 @@
 </details>
 
 <details>
-<summary><strong>🟧 Medium</strong> — 55 solved</summary>
+<summary><strong>🟧 Medium</strong> — 56 solved</summary>
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
@@ -186,6 +186,7 @@
 | 2914 | [Minimum Number of Changes to Make Binary String Beautiful](problems/2914-Minimum-Number-of-Changes-to-Make-Binary-String-Beautiful) | 🟧 Medium | `Java` | 2026-11-18 |
 | 2958 | [Length of Longest Subarray With at Most K Frequency](problems/2958-Length-of-Longest-Subarray-With-at-Most-K-Frequency) | 🟧 Medium | `Java` | 2026-10-11 |
 | 3331 | [Find Subtree Sizes After Changes](problems/3331-Find-Subtree-Sizes-After-Changes) | 🟧 Medium | `Java` | 2026-11-21 |
+| 3561 | [Resulting String After Adjacent Removals](problems/3561-Resulting-String-After-Adjacent-Removals) | 🟧 Medium | `Java` | 2026-12-05 |
 | 3693 | [Climbing Stairs II](problems/3693-Climbing-Stairs-II) | 🟧 Medium | `Java` | 2026-11-10 |
 | 3789 | [Minimum Cost to Acquire Required Items](problems/3789-Minimum-Cost-to-Acquire-Required-Items) | 🟧 Medium | `Java` | 2026-11-11 |
 | 3946 | [Maximum Number of Items From Sale I](problems/3946-Maximum-Number-of-Items-From-Sale-I) | 🟧 Medium | `Java` | 2026-11-27 |
