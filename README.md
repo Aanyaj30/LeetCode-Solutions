@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-145%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-80%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-56%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-9%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-146%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-80%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-56%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-10%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -31,6 +31,7 @@
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
+| 2097 | [Valid Arrangement of Pairs](problems/2097-Valid-Arrangement-of-Pairs) | 🟥 Hard | `Java` | 2026-12-06 |
 | 3561 | [Resulting String After Adjacent Removals](problems/3561-Resulting-String-After-Adjacent-Removals) | 🟧 Medium | `Java` | 2026-12-05 |
 | 3884 | [First Matching Character From Both Ends](problems/3884-First-Matching-Character-From-Both-Ends) | 🟩 Easy | `Java` | 2026-12-04 |
 | 145 | [Binary Tree Postorder Traversal](problems/0145-Binary-Tree-Postorder-Traversal) | 🟩 Easy | `Java` | 2026-12-04 |
@@ -40,7 +41,6 @@
 | 977 | [Squares of a Sorted Array](problems/0977-Squares-of-a-Sorted-Array) | 🟩 Easy | `Java` | 2026-12-03 |
 | 763 | [Partition Labels](problems/0763-Partition-Labels) | 🟧 Medium | `Java` | 2026-12-03 |
 | 443 | [String Compression](problems/0443-String-Compression) | 🟧 Medium | `Java` | 2026-12-03 |
-| 344 | [Reverse String](problems/0344-Reverse-String) | 🟩 Easy | `Java` | 2026-12-03 |
 
 <details>
 <summary><strong>🟩 Easy</strong> — 80 solved</summary>
@@ -195,7 +195,7 @@
 </details>
 
 <details>
-<summary><strong>🟥 Hard</strong> — 9 solved</summary>
+<summary><strong>🟥 Hard</strong> — 10 solved</summary>
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
@@ -203,6 +203,7 @@
 | 1203 | [Sort Items by Groups Respecting Dependencies](problems/1203-Sort-Items-by-Groups-Respecting-Dependencies) | 🟥 Hard | `Java` | 2026-12-03 |
 | 1606 | [Find Servers That Handled Most Number of Requests](problems/1606-Find-Servers-That-Handled-Most-Number-of-Requests) | 🟥 Hard | `Java` | 2026-11-09 |
 | 2076 | [Process Restricted Friend Requests](problems/2076-Process-Restricted-Friend-Requests) | 🟥 Hard | `Java` | 2026-11-29 |
+| 2097 | [Valid Arrangement of Pairs](problems/2097-Valid-Arrangement-of-Pairs) | 🟥 Hard | `Java` | 2026-12-06 |
 | 2911 | [Minimum Changes to Make K Semi-palindromes](problems/2911-Minimum-Changes-to-Make-K-Semi-palindromes) | 🟥 Hard | `Java` | 2026-11-17 |
 | 3041 | [Maximize Consecutive Elements in an Array After Modification](problems/3041-Maximize-Consecutive-Elements-in-an-Array-After-Modification) | 🟥 Hard | `Java` | 2026-11-20 |
 | 3420 | [Count Non-Decreasing Subarrays After K Operations](problems/3420-Count-Non-Decreasing-Subarrays-After-K-Operations) | 🟥 Hard | `Java` | 2026-11-13 |
