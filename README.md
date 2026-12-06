@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-147%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-81%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-56%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-10%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-148%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-82%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-56%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-10%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -31,6 +31,7 @@
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
+| 3005 | [Count Elements With Maximum Frequency](problems/3005-Count-Elements-With-Maximum-Frequency) | 🟩 Easy | `Java` | 2026-12-06 |
 | 2097 | [Valid Arrangement of Pairs](problems/2097-Valid-Arrangement-of-Pairs) | 🟥 Hard | `Java` | 2026-12-06 |
 | 303 | [Range Sum Query - Immutable](problems/0303-Range-Sum-Query---Immutable) | 🟩 Easy | `Java` | 2026-12-06 |
 | 3561 | [Resulting String After Adjacent Removals](problems/3561-Resulting-String-After-Adjacent-Removals) | 🟧 Medium | `Java` | 2026-12-05 |
@@ -40,10 +41,9 @@
 | 94 | [Binary Tree Inorder Traversal](problems/0094-Binary-Tree-Inorder-Traversal) | 🟩 Easy | `Java` | 2026-12-04 |
 | 1203 | [Sort Items by Groups Respecting Dependencies](problems/1203-Sort-Items-by-Groups-Respecting-Dependencies) | 🟥 Hard | `Java` | 2026-12-03 |
 | 977 | [Squares of a Sorted Array](problems/0977-Squares-of-a-Sorted-Array) | 🟩 Easy | `Java` | 2026-12-03 |
-| 763 | [Partition Labels](problems/0763-Partition-Labels) | 🟧 Medium | `Java` | 2026-12-03 |
 
 <details>
-<summary><strong>🟩 Easy</strong> — 81 solved</summary>
+<summary><strong>🟩 Easy</strong> — 82 solved</summary>
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
@@ -118,6 +118,7 @@
 | 2798 | [Number of Employees Who Met the Target](problems/2798-Number-of-Employees-Who-Met-the-Target) | 🟩 Easy | `Java` | 2026-11-23 |
 | 2894 | [Divisible and Non-divisible Sums Difference](problems/2894-Divisible-and-Non-divisible-Sums-Difference) | 🟩 Easy | `Java` | 2026-11-23 |
 | 2942 | [Find Words Containing Character](problems/2942-Find-Words-Containing-Character) | 🟩 Easy | `Java` | 2026-11-24 |
+| 3005 | [Count Elements With Maximum Frequency](problems/3005-Count-Elements-With-Maximum-Frequency) | 🟩 Easy | `Java` | 2026-12-06 |
 | 3090 | [Maximum Length Substring With Two Occurrences](problems/3090-Maximum-Length-Substring-With-Two-Occurrences) | 🟩 Easy | `Java` | 2026-10-11 |
 | 3099 | [Harshad Number](problems/3099-Harshad-Number) | 🟩 Easy | `Java` | 2026-11-24 |
 | 3105 | [Longest Strictly Increasing or Strictly Decreasing Subarray](problems/3105-Longest-Strictly-Increasing-or-Strictly-Decreasing-Subarray) | 🟩 Easy | `Java` | 2026-11-12 |
