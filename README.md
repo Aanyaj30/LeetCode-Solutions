@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-148%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-82%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-56%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-10%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-149%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-83%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-56%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-10%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -34,22 +34,23 @@
 | 3005 | [Count Elements With Maximum Frequency](problems/3005-Count-Elements-With-Maximum-Frequency) | 🟩 Easy | `Java` | 2026-12-06 |
 | 2097 | [Valid Arrangement of Pairs](problems/2097-Valid-Arrangement-of-Pairs) | 🟥 Hard | `Java` | 2026-12-06 |
 | 303 | [Range Sum Query - Immutable](problems/0303-Range-Sum-Query---Immutable) | 🟩 Easy | `Java` | 2026-12-06 |
+| 27 | [Remove Element](problems/0027-Remove-Element) | 🟩 Easy | `Java` | 2026-12-06 |
 | 3561 | [Resulting String After Adjacent Removals](problems/3561-Resulting-String-After-Adjacent-Removals) | 🟧 Medium | `Java` | 2026-12-05 |
 | 3884 | [First Matching Character From Both Ends](problems/3884-First-Matching-Character-From-Both-Ends) | 🟩 Easy | `Java` | 2026-12-04 |
 | 145 | [Binary Tree Postorder Traversal](problems/0145-Binary-Tree-Postorder-Traversal) | 🟩 Easy | `Java` | 2026-12-04 |
 | 144 | [Binary Tree Preorder Traversal](problems/0144-Binary-Tree-Preorder-Traversal) | 🟩 Easy | `Java` | 2026-12-04 |
 | 94 | [Binary Tree Inorder Traversal](problems/0094-Binary-Tree-Inorder-Traversal) | 🟩 Easy | `Java` | 2026-12-04 |
 | 1203 | [Sort Items by Groups Respecting Dependencies](problems/1203-Sort-Items-by-Groups-Respecting-Dependencies) | 🟥 Hard | `Java` | 2026-12-03 |
-| 977 | [Squares of a Sorted Array](problems/0977-Squares-of-a-Sorted-Array) | 🟩 Easy | `Java` | 2026-12-03 |
 
 <details>
-<summary><strong>🟩 Easy</strong> — 82 solved</summary>
+<summary><strong>🟩 Easy</strong> — 83 solved</summary>
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
 | 20 | [Valid Parentheses](problems/0020-Valid-Parentheses) | 🟩 Easy | `Java` | 2026-11-16 |
 | 21 | [Merge Two Sorted Lists](problems/0021-Merge-Two-Sorted-Lists) | 🟩 Easy | `Java` | 2026-10-31 |
 | 26 | [Remove Duplicates from Sorted Array](problems/0026-Remove-Duplicates-from-Sorted-Array) | 🟩 Easy | `Java` | 2026-12-03 |
+| 27 | [Remove Element](problems/0027-Remove-Element) | 🟩 Easy | `Java` | 2026-12-06 |
 | 83 | [Remove Duplicates from Sorted List](problems/0083-Remove-Duplicates-from-Sorted-List) | 🟩 Easy | `Java` | 2026-10-31 |
 | 88 | [Merge Sorted Array](problems/0088-Merge-Sorted-Array) | 🟩 Easy | `Java` | 2026-12-03 |
 | 94 | [Binary Tree Inorder Traversal](problems/0094-Binary-Tree-Inorder-Traversal) | 🟩 Easy | `Java` | 2026-12-04 |
