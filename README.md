@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-156%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-84%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-61%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-11%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-157%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-85%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-61%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-11%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -32,6 +32,7 @@
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
 | 2256 | [Minimum Average Difference](problems/2256-Minimum-Average-Difference) | 🟧 Medium | `Java` | 2026-12-08 |
+| 392 | [Is Subsequence](problems/0392-Is-Subsequence) | 🟩 Easy | `Java` | 2026-12-08 |
 | 29 | [Divide Two Integers](problems/0029-Divide-Two-Integers) | 🟧 Medium | `Java` | 2026-12-08 |
 | 11 | [Container With Most Water](problems/0011-Container-With-Most-Water) | 🟧 Medium | `Java` | 2026-12-08 |
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](problems/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters) | 🟧 Medium | `Java` | 2026-12-07 |
@@ -40,10 +41,9 @@
 | 42 | [Trapping Rain Water](problems/0042-Trapping-Rain-Water) | 🟥 Hard | `Java` | 2026-12-07 |
 | 3005 | [Count Elements With Maximum Frequency](problems/3005-Count-Elements-With-Maximum-Frequency) | 🟩 Easy | `Java` | 2026-12-06 |
 | 2097 | [Valid Arrangement of Pairs](problems/2097-Valid-Arrangement-of-Pairs) | 🟥 Hard | `Java` | 2026-12-06 |
-| 303 | [Range Sum Query - Immutable](problems/0303-Range-Sum-Query---Immutable) | 🟩 Easy | `Java` | 2026-12-06 |
 
 <details>
-<summary><strong>🟩 Easy</strong> — 84 solved</summary>
+<summary><strong>🟩 Easy</strong> — 85 solved</summary>
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
@@ -70,6 +70,7 @@
 | 344 | [Reverse String](problems/0344-Reverse-String) | 🟩 Easy | `Java` | 2026-12-03 |
 | 345 | [Reverse Vowels of a String](problems/0345-Reverse-Vowels-of-a-String) | 🟩 Easy | `Java` | 2026-11-29 |
 | 387 | [First Unique Character in a String](problems/0387-First-Unique-Character-in-a-String) | 🟩 Easy | `Java` | 2026-10-24 |
+| 392 | [Is Subsequence](problems/0392-Is-Subsequence) | 🟩 Easy | `Java` | 2026-12-08 |
 | 414 | [Third Maximum Number](problems/0414-Third-Maximum-Number) | 🟩 Easy | `Java` | 2026-11-05 |
 | 463 | [Island Perimeter](problems/0463-Island-Perimeter) | 🟩 Easy | `Java` | 2026-11-22 |
 | 496 | [Next Greater Element I](problems/0496-Next-Greater-Element-I) | 🟩 Easy | `Java` | 2026-11-17 |
