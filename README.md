@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-160%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-87%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-61%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-12%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-161%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-88%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-61%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-12%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -33,6 +33,7 @@
 |:---:|:--------|:----------:|:--------:|:----:|
 | 2301 | [Match Substring After Replacement](problems/2301-Match-Substring-After-Replacement) | 🟥 Hard | `Java` | 2026-12-09 |
 | 1952 | [Three Divisors](problems/1952-Three-Divisors) | 🟩 Easy | `Java` | 2026-12-09 |
+| 1550 | [Three Consecutive Odds](problems/1550-Three-Consecutive-Odds) | 🟩 Easy | `Java` | 2026-12-09 |
 | 2256 | [Minimum Average Difference](problems/2256-Minimum-Average-Difference) | 🟧 Medium | `Java` | 2026-12-08 |
 | 392 | [Is Subsequence](problems/0392-Is-Subsequence) | 🟩 Easy | `Java` | 2026-12-08 |
 | 29 | [Divide Two Integers](problems/0029-Divide-Two-Integers) | 🟧 Medium | `Java` | 2026-12-08 |
@@ -40,10 +41,9 @@
 | 11 | [Container With Most Water](problems/0011-Container-With-Most-Water) | 🟧 Medium | `Java` | 2026-12-08 |
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](problems/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters) | 🟧 Medium | `Java` | 2026-12-07 |
 | 680 | [Valid Palindrome II](problems/0680-Valid-Palindrome-II) | 🟩 Easy | `Java` | 2026-12-07 |
-| 75 | [Sort Colors](problems/0075-Sort-Colors) | 🟧 Medium | `Java` | 2026-12-07 |
 
 <details>
-<summary><strong>🟩 Easy</strong> — 87 solved</summary>
+<summary><strong>🟩 Easy</strong> — 88 solved</summary>
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
@@ -101,6 +101,7 @@
 | 1470 | [Shuffle the Array](problems/1470-Shuffle-the-Array) | 🟩 Easy | `Java` | 2026-11-03 |
 | 1480 | [Running Sum of 1d Array](problems/1480-Running-Sum-of-1d-Array) | 🟩 Easy | `Java` | 2026-11-03 |
 | 1512 | [Number of Good Pairs](problems/1512-Number-of-Good-Pairs) | 🟩 Easy | `Java` | 2026-11-03 |
+| 1550 | [Three Consecutive Odds](problems/1550-Three-Consecutive-Odds) | 🟩 Easy | `Java` | 2026-12-09 |
 | 1572 | [Matrix Diagonal Sum](problems/1572-Matrix-Diagonal-Sum) | 🟩 Easy | `Java` | 2026-11-27 |
 | 1704 | [Determine if String Halves Are Alike](problems/1704-Determine-if-String-Halves-Are-Alike) | 🟩 Easy | `Java` | 2026-11-27 |
 | 1768 | [Merge Strings Alternately](problems/1768-Merge-Strings-Alternately) | 🟩 Easy | `Java` | 2026-11-28 |
