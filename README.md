@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-162%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-88%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-62%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-12%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-163%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-88%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-63%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-12%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -31,6 +31,7 @@
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
+| 2295 | [Replace Elements in an Array](problems/2295-Replace-Elements-in-an-Array) | 🟧 Medium | `Java` | 2026-12-10 |
 | 622 | [Design Circular Queue](problems/0622-Design-Circular-Queue) | 🟧 Medium | `Java` | 2026-12-10 |
 | 2301 | [Match Substring After Replacement](problems/2301-Match-Substring-After-Replacement) | 🟥 Hard | `Java` | 2026-12-09 |
 | 1952 | [Three Divisors](problems/1952-Three-Divisors) | 🟩 Easy | `Java` | 2026-12-09 |
@@ -40,7 +41,6 @@
 | 29 | [Divide Two Integers](problems/0029-Divide-Two-Integers) | 🟧 Medium | `Java` | 2026-12-08 |
 | 13 | [Roman to Integer](problems/0013-Roman-to-Integer) | 🟩 Easy | `Java` | 2026-12-08 |
 | 11 | [Container With Most Water](problems/0011-Container-With-Most-Water) | 🟧 Medium | `Java` | 2026-12-08 |
-| 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](problems/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters) | 🟧 Medium | `Java` | 2026-12-07 |
 
 <details>
 <summary><strong>🟩 Easy</strong> — 88 solved</summary>
@@ -139,7 +139,7 @@
 </details>
 
 <details>
-<summary><strong>🟧 Medium</strong> — 62 solved</summary>
+<summary><strong>🟧 Medium</strong> — 63 solved</summary>
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
@@ -195,6 +195,7 @@
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](problems/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters) | 🟧 Medium | `Java` | 2026-12-07 |
 | 2095 | [Delete the Middle Node of a Linked List](problems/2095-Delete-the-Middle-Node-of-a-Linked-List) | 🟧 Medium | `Java` | 2026-11-01 |
 | 2256 | [Minimum Average Difference](problems/2256-Minimum-Average-Difference) | 🟧 Medium | `Java` | 2026-12-08 |
+| 2295 | [Replace Elements in an Array](problems/2295-Replace-Elements-in-an-Array) | 🟧 Medium | `Java` | 2026-12-10 |
 | 2567 | [Minimum Score by Changing Two Elements](problems/2567-Minimum-Score-by-Changing-Two-Elements) | 🟧 Medium | `Java` | 2026-11-19 |
 | 2747 | [Count Zero Request Servers](problems/2747-Count-Zero-Request-Servers) | 🟧 Medium | `Java` | 2026-11-06 |
 | 2914 | [Minimum Number of Changes to Make Binary String Beautiful](problems/2914-Minimum-Number-of-Changes-to-Make-Binary-String-Beautiful) | 🟧 Medium | `Java` | 2026-11-18 |
