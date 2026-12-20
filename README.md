@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-176%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-92%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-71%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-13%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-177%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-93%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-71%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-13%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -38,15 +38,16 @@
 | 779 | [K-th Symbol in Grammar](problems/0779-K-th-Symbol-in-Grammar) | 🟧 Medium | `Java` | 2026-12-20 |
 | 46 | [Permutations](problems/0046-Permutations) | 🟧 Medium | `Java` | 2026-12-20 |
 | 22 | [Generate Parentheses](problems/0022-Generate-Parentheses) | 🟧 Medium | `Java` | 2026-12-20 |
+| 9 | [Palindrome Number](problems/0009-Palindrome-Number) | 🟩 Easy | `Java` | 2026-12-20 |
 | 1961 | [Check If String Is a Prefix of Array](problems/1961-Check-If-String-Is-a-Prefix-of-Array) | 🟩 Easy | `Java` | 2026-12-19 |
 | 78 | [Subsets](problems/0078-Subsets) | 🟧 Medium | `Java` | 2026-12-19 |
-| 1844 | [Replace All Digits with Characters](problems/1844-Replace-All-Digits-with-Characters) | 🟩 Easy | `Java` | 2026-12-13 |
 
 <details>
-<summary><strong>🟩 Easy</strong> — 92 solved</summary>
+<summary><strong>🟩 Easy</strong> — 93 solved</summary>
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
+| 9 | [Palindrome Number](problems/0009-Palindrome-Number) | 🟩 Easy | `Java` | 2026-12-20 |
 | 13 | [Roman to Integer](problems/0013-Roman-to-Integer) | 🟩 Easy | `Java` | 2026-12-08 |
 | 20 | [Valid Parentheses](problems/0020-Valid-Parentheses) | 🟩 Easy | `Java` | 2026-11-16 |
 | 21 | [Merge Two Sorted Lists](problems/0021-Merge-Two-Sorted-Lists) | 🟩 Easy | `Java` | 2026-10-31 |
