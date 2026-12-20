@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-177%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-93%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-71%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-13%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-178%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-94%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-71%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-13%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -36,14 +36,14 @@
 | 1502 | [Can Make Arithmetic Progression From Sequence](problems/1502-Can-Make-Arithmetic-Progression-From-Sequence) | 🟩 Easy | `Java` | 2026-12-20 |
 | 950 | [Reveal Cards In Increasing Order](problems/0950-Reveal-Cards-In-Increasing-Order) | 🟧 Medium | `Java` | 2026-12-20 |
 | 779 | [K-th Symbol in Grammar](problems/0779-K-th-Symbol-in-Grammar) | 🟧 Medium | `Java` | 2026-12-20 |
+| 263 | [Ugly Number](problems/0263-Ugly-Number) | 🟩 Easy | `Java` | 2026-12-20 |
 | 46 | [Permutations](problems/0046-Permutations) | 🟧 Medium | `Java` | 2026-12-20 |
 | 22 | [Generate Parentheses](problems/0022-Generate-Parentheses) | 🟧 Medium | `Java` | 2026-12-20 |
 | 9 | [Palindrome Number](problems/0009-Palindrome-Number) | 🟩 Easy | `Java` | 2026-12-20 |
 | 1961 | [Check If String Is a Prefix of Array](problems/1961-Check-If-String-Is-a-Prefix-of-Array) | 🟩 Easy | `Java` | 2026-12-19 |
-| 78 | [Subsets](problems/0078-Subsets) | 🟧 Medium | `Java` | 2026-12-19 |
 
 <details>
-<summary><strong>🟩 Easy</strong> — 93 solved</summary>
+<summary><strong>🟩 Easy</strong> — 94 solved</summary>
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
@@ -65,6 +65,7 @@
 | 217 | [Contains Duplicate](problems/0217-Contains-Duplicate) | 🟩 Easy | `Java` | 2026-11-05 |
 | 234 | [Palindrome Linked List](problems/0234-Palindrome-Linked-List) | 🟩 Easy | `Java` | 2026-10-30 |
 | 258 | [Add Digits](problems/0258-Add-Digits) | 🟩 Easy | `Java` | 2026-12-02 |
+| 263 | [Ugly Number](problems/0263-Ugly-Number) | 🟩 Easy | `Java` | 2026-12-20 |
 | 283 | [Move Zeroes](problems/0283-Move-Zeroes) | 🟩 Easy | `Java` | 2026-12-03 |
 | 292 | [Nim Game](problems/0292-Nim-Game) | 🟩 Easy | `Java` | 2026-12-02 |
 | 303 | [Range Sum Query - Immutable](problems/0303-Range-Sum-Query---Immutable) | 🟩 Easy | `Java` | 2026-12-06 |
