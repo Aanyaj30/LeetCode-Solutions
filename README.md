@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-172%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-90%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-69%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-13%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-173%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-90%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-70%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-13%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -32,6 +32,7 @@
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
 | 2104 | [Sum of Subarray Ranges](problems/2104-Sum-of-Subarray-Ranges) | 🟧 Medium | `Java` | 2026-12-20 |
+| 950 | [Reveal Cards In Increasing Order](problems/0950-Reveal-Cards-In-Increasing-Order) | 🟧 Medium | `Java` | 2026-12-20 |
 | 779 | [K-th Symbol in Grammar](problems/0779-K-th-Symbol-in-Grammar) | 🟧 Medium | `Java` | 2026-12-20 |
 | 22 | [Generate Parentheses](problems/0022-Generate-Parentheses) | 🟧 Medium | `Java` | 2026-12-20 |
 | 1961 | [Check If String Is a Prefix of Array](problems/1961-Check-If-String-Is-a-Prefix-of-Array) | 🟩 Easy | `Java` | 2026-12-19 |
@@ -40,7 +41,6 @@
 | 3732 | [Maximum Product of Three Elements After One Replacement](problems/3732-Maximum-Product-of-Three-Elements-After-One-Replacement) | 🟧 Medium | `Java` | 2026-12-12 |
 | 3983 | [Subsequence After One Replacement](problems/3983-Subsequence-After-One-Replacement) | 🟧 Medium | `Java` | 2026-12-11 |
 | 2295 | [Replace Elements in an Array](problems/2295-Replace-Elements-in-an-Array) | 🟧 Medium | `Java` | 2026-12-10 |
-| 622 | [Design Circular Queue](problems/0622-Design-Circular-Queue) | 🟧 Medium | `Java` | 2026-12-10 |
 
 <details>
 <summary><strong>🟩 Easy</strong> — 90 solved</summary>
@@ -141,7 +141,7 @@
 </details>
 
 <details>
-<summary><strong>🟧 Medium</strong> — 69 solved</summary>
+<summary><strong>🟧 Medium</strong> — 70 solved</summary>
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
@@ -185,6 +185,7 @@
 | 779 | [K-th Symbol in Grammar](problems/0779-K-th-Symbol-in-Grammar) | 🟧 Medium | `Java` | 2026-12-20 |
 | 875 | [Koko Eating Bananas](problems/0875-Koko-Eating-Bananas) | 🟧 Medium | `Java` | 2026-10-27 |
 | 921 | [Minimum Add to Make Parentheses Valid](problems/0921-Minimum-Add-to-Make-Parentheses-Valid) | 🟧 Medium | `Java` | 2026-11-16 |
+| 950 | [Reveal Cards In Increasing Order](problems/0950-Reveal-Cards-In-Increasing-Order) | 🟧 Medium | `Java` | 2026-12-20 |
 | 1011 | [Capacity To Ship Packages Within D Days](problems/1011-Capacity-To-Ship-Packages-Within-D-Days) | 🟧 Medium | `Java` | 2026-10-25 |
 | 1201 | [Ugly Number III](problems/1201-Ugly-Number-III) | 🟧 Medium | `Java` | 2026-12-01 |
 | 1202 | [Smallest String With Swaps](problems/1202-Smallest-String-With-Swaps) | 🟧 Medium | `Java` | 2026-12-02 |
