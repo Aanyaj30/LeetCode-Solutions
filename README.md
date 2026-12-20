@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-178%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-94%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-71%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-13%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-179%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-94%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-72%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-13%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -34,13 +34,13 @@
 | 2485 | [Find the Pivot Integer](problems/2485-Find-the-Pivot-Integer) | 🟩 Easy | `Java` | 2026-12-20 |
 | 2104 | [Sum of Subarray Ranges](problems/2104-Sum-of-Subarray-Ranges) | 🟧 Medium | `Java` | 2026-12-20 |
 | 1502 | [Can Make Arithmetic Progression From Sequence](problems/1502-Can-Make-Arithmetic-Progression-From-Sequence) | 🟩 Easy | `Java` | 2026-12-20 |
+| 1015 | [Smallest Integer Divisible by K](problems/1015-Smallest-Integer-Divisible-by-K) | 🟧 Medium | `Java` | 2026-12-20 |
 | 950 | [Reveal Cards In Increasing Order](problems/0950-Reveal-Cards-In-Increasing-Order) | 🟧 Medium | `Java` | 2026-12-20 |
 | 779 | [K-th Symbol in Grammar](problems/0779-K-th-Symbol-in-Grammar) | 🟧 Medium | `Java` | 2026-12-20 |
 | 263 | [Ugly Number](problems/0263-Ugly-Number) | 🟩 Easy | `Java` | 2026-12-20 |
 | 46 | [Permutations](problems/0046-Permutations) | 🟧 Medium | `Java` | 2026-12-20 |
 | 22 | [Generate Parentheses](problems/0022-Generate-Parentheses) | 🟧 Medium | `Java` | 2026-12-20 |
 | 9 | [Palindrome Number](problems/0009-Palindrome-Number) | 🟩 Easy | `Java` | 2026-12-20 |
-| 1961 | [Check If String Is a Prefix of Array](problems/1961-Check-If-String-Is-a-Prefix-of-Array) | 🟩 Easy | `Java` | 2026-12-19 |
 
 <details>
 <summary><strong>🟩 Easy</strong> — 94 solved</summary>
@@ -145,7 +145,7 @@
 </details>
 
 <details>
-<summary><strong>🟧 Medium</strong> — 71 solved</summary>
+<summary><strong>🟧 Medium</strong> — 72 solved</summary>
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
@@ -192,6 +192,7 @@
 | 921 | [Minimum Add to Make Parentheses Valid](problems/0921-Minimum-Add-to-Make-Parentheses-Valid) | 🟧 Medium | `Java` | 2026-11-16 |
 | 950 | [Reveal Cards In Increasing Order](problems/0950-Reveal-Cards-In-Increasing-Order) | 🟧 Medium | `Java` | 2026-12-20 |
 | 1011 | [Capacity To Ship Packages Within D Days](problems/1011-Capacity-To-Ship-Packages-Within-D-Days) | 🟧 Medium | `Java` | 2026-10-25 |
+| 1015 | [Smallest Integer Divisible by K](problems/1015-Smallest-Integer-Divisible-by-K) | 🟧 Medium | `Java` | 2026-12-20 |
 | 1201 | [Ugly Number III](problems/1201-Ugly-Number-III) | 🟧 Medium | `Java` | 2026-12-01 |
 | 1202 | [Smallest String With Swaps](problems/1202-Smallest-String-With-Swaps) | 🟧 Medium | `Java` | 2026-12-02 |
 | 1343 | [Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold](problems/1343-Number-of-Sub-arrays-of-Size-K-and-Average-Greater-than-or-Equal-to-Threshold) | 🟧 Medium | `Java` | 2026-10-06 |
