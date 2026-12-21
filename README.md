@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-179%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-94%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-72%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-13%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-180%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-95%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-72%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-13%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -31,6 +31,7 @@
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
+| 175 | [Combine Two Tables](problems/0175-Combine-Two-Tables) | 🟩 Easy | `MySQL` | 2026-12-21 |
 | 2485 | [Find the Pivot Integer](problems/2485-Find-the-Pivot-Integer) | 🟩 Easy | `Java` | 2026-12-20 |
 | 2104 | [Sum of Subarray Ranges](problems/2104-Sum-of-Subarray-Ranges) | 🟧 Medium | `Java` | 2026-12-20 |
 | 1502 | [Can Make Arithmetic Progression From Sequence](problems/1502-Can-Make-Arithmetic-Progression-From-Sequence) | 🟩 Easy | `Java` | 2026-12-20 |
@@ -40,10 +41,9 @@
 | 728 | [Self Dividing Numbers](problems/0728-Self-Dividing-Numbers) | 🟩 Easy | `Java` | 2026-12-20 |
 | 263 | [Ugly Number](problems/0263-Ugly-Number) | 🟩 Easy | `Java` | 2026-12-20 |
 | 46 | [Permutations](problems/0046-Permutations) | 🟧 Medium | `Java` | 2026-12-20 |
-| 22 | [Generate Parentheses](problems/0022-Generate-Parentheses) | 🟧 Medium | `Java` | 2026-12-20 |
 
 <details>
-<summary><strong>🟩 Easy</strong> — 94 solved</summary>
+<summary><strong>🟩 Easy</strong> — 95 solved</summary>
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
@@ -60,6 +60,7 @@
 | 144 | [Binary Tree Preorder Traversal](problems/0144-Binary-Tree-Preorder-Traversal) | 🟩 Easy | `Java` | 2026-12-04 |
 | 145 | [Binary Tree Postorder Traversal](problems/0145-Binary-Tree-Postorder-Traversal) | 🟩 Easy | `Java` | 2026-12-04 |
 | 160 | [Intersection of Two Linked Lists](problems/0160-Intersection-of-Two-Linked-Lists) | 🟩 Easy | `Java` | 2026-10-30 |
+| 175 | [Combine Two Tables](problems/0175-Combine-Two-Tables) | 🟩 Easy | `MySQL` | 2026-12-21 |
 | 203 | [Remove Linked List Elements](problems/0203-Remove-Linked-List-Elements) | 🟩 Easy | `Java` | 2026-11-01 |
 | 206 | [Reverse Linked List](problems/0206-Reverse-Linked-List) | 🟩 Easy | `Java` | 2026-10-31 |
 | 217 | [Contains Duplicate](problems/0217-Contains-Duplicate) | 🟩 Easy | `Java` | 2026-11-05 |
