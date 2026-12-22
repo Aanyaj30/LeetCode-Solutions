@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-186%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-100%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-72%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-14%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-187%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-101%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-72%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-14%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -32,6 +32,7 @@
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
 | 3545 | [Minimum Deletions for At Most K Distinct Characters](problems/3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters) | 🟩 Easy | `Java` | 2026-12-22 |
+| 441 | [Arranging Coins](problems/0441-Arranging-Coins) | 🟩 Easy | `Java` | 2026-12-22 |
 | 2060 | [Check if an Original String Exists Given Two Encoded Strings](problems/2060-Check-if-an-Original-String-Exists-Given-Two-Encoded-Strings) | 🟥 Hard | `Java` | 2026-12-21 |
 | 1678 | [Goal Parser Interpretation](problems/1678-Goal-Parser-Interpretation) | 🟩 Easy | `Java` | 2026-12-21 |
 | 620 | [Not Boring Movies](problems/0620-Not-Boring-Movies) | 🟩 Easy | `MySQL` | 2026-12-21 |
@@ -40,10 +41,9 @@
 | 175 | [Combine Two Tables](problems/0175-Combine-Two-Tables) | 🟩 Easy | `MySQL` | 2026-12-21 |
 | 2485 | [Find the Pivot Integer](problems/2485-Find-the-Pivot-Integer) | 🟩 Easy | `Java` | 2026-12-20 |
 | 2104 | [Sum of Subarray Ranges](problems/2104-Sum-of-Subarray-Ranges) | 🟧 Medium | `Java` | 2026-12-20 |
-| 1502 | [Can Make Arithmetic Progression From Sequence](problems/1502-Can-Make-Arithmetic-Progression-From-Sequence) | 🟩 Easy | `Java` | 2026-12-20 |
 
 <details>
-<summary><strong>🟩 Easy</strong> — 100 solved</summary>
+<summary><strong>🟩 Easy</strong> — 101 solved</summary>
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
@@ -77,6 +77,7 @@
 | 387 | [First Unique Character in a String](problems/0387-First-Unique-Character-in-a-String) | 🟩 Easy | `Java` | 2026-10-24 |
 | 392 | [Is Subsequence](problems/0392-Is-Subsequence) | 🟩 Easy | `Java` | 2026-12-08 |
 | 414 | [Third Maximum Number](problems/0414-Third-Maximum-Number) | 🟩 Easy | `Java` | 2026-11-05 |
+| 441 | [Arranging Coins](problems/0441-Arranging-Coins) | 🟩 Easy | `Java` | 2026-12-22 |
 | 463 | [Island Perimeter](problems/0463-Island-Perimeter) | 🟩 Easy | `Java` | 2026-11-22 |
 | 496 | [Next Greater Element I](problems/0496-Next-Greater-Element-I) | 🟩 Easy | `Java` | 2026-11-17 |
 | 509 | [Fibonacci Number](problems/0509-Fibonacci-Number) | 🟩 Easy | `Java` | 2026-11-22 |
