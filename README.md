@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-188%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-102%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-72%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-14%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-189%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-103%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-72%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-14%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -34,16 +34,16 @@
 | 3545 | [Minimum Deletions for At Most K Distinct Characters](problems/3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters) | 🟩 Easy | `Java` | 2026-12-22 |
 | 1108 | [Defanging an IP Address](problems/1108-Defanging-an-IP-Address) | 🟩 Easy | `Java` | 2026-12-22 |
 | 441 | [Arranging Coins](problems/0441-Arranging-Coins) | 🟩 Easy | `Java` | 2026-12-22 |
+| 383 | [Ransom Note](problems/0383-Ransom-Note) | 🟩 Easy | `Java` | 2026-12-22 |
 | 2060 | [Check if an Original String Exists Given Two Encoded Strings](problems/2060-Check-if-an-Original-String-Exists-Given-Two-Encoded-Strings) | 🟥 Hard | `Java` | 2026-12-21 |
 | 1678 | [Goal Parser Interpretation](problems/1678-Goal-Parser-Interpretation) | 🟩 Easy | `Java` | 2026-12-21 |
 | 620 | [Not Boring Movies](problems/0620-Not-Boring-Movies) | 🟩 Easy | `MySQL` | 2026-12-21 |
 | 584 | [Find Customer Referee](problems/0584-Find-Customer-Referee) | 🟩 Easy | `MySQL` | 2026-12-21 |
 | 181 | [Employees Earning More Than Their Managers](problems/0181-Employees-Earning-More-Than-Their-Managers) | 🟩 Easy | `MySQL` | 2026-12-21 |
 | 175 | [Combine Two Tables](problems/0175-Combine-Two-Tables) | 🟩 Easy | `MySQL` | 2026-12-21 |
-| 2485 | [Find the Pivot Integer](problems/2485-Find-the-Pivot-Integer) | 🟩 Easy | `Java` | 2026-12-20 |
 
 <details>
-<summary><strong>🟩 Easy</strong> — 102 solved</summary>
+<summary><strong>🟩 Easy</strong> — 103 solved</summary>
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
@@ -74,6 +74,7 @@
 | 342 | [Power of Four](problems/0342-Power-of-Four) | 🟩 Easy | `Java` | 2026-12-02 |
 | 344 | [Reverse String](problems/0344-Reverse-String) | 🟩 Easy | `Java` | 2026-12-03 |
 | 345 | [Reverse Vowels of a String](problems/0345-Reverse-Vowels-of-a-String) | 🟩 Easy | `Java` | 2026-11-29 |
+| 383 | [Ransom Note](problems/0383-Ransom-Note) | 🟩 Easy | `Java` | 2026-12-22 |
 | 387 | [First Unique Character in a String](problems/0387-First-Unique-Character-in-a-String) | 🟩 Easy | `Java` | 2026-10-24 |
 | 392 | [Is Subsequence](problems/0392-Is-Subsequence) | 🟩 Easy | `Java` | 2026-12-08 |
 | 414 | [Third Maximum Number](problems/0414-Third-Maximum-Number) | 🟩 Easy | `Java` | 2026-11-05 |
