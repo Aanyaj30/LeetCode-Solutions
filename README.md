@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-192%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-105%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-72%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-15%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-193%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-105%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-72%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-16%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -32,6 +32,7 @@
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
 | 2262 | [Total Appeal of A String](problems/2262-Total-Appeal-of-A-String) | 🟥 Hard | `Java` | 2026-12-23 |
+| 460 | [LFU Cache](problems/0460-LFU-Cache) | 🟥 Hard | `Java` | 2026-12-23 |
 | 3545 | [Minimum Deletions for At Most K Distinct Characters](problems/3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters) | 🟩 Easy | `Java` | 2026-12-22 |
 | 1108 | [Defanging an IP Address](problems/1108-Defanging-an-IP-Address) | 🟩 Easy | `Java` | 2026-12-22 |
 | 441 | [Arranging Coins](problems/0441-Arranging-Coins) | 🟩 Easy | `Java` | 2026-12-22 |
@@ -40,7 +41,6 @@
 | 225 | [Implement Stack using Queues](problems/0225-Implement-Stack-using-Queues) | 🟩 Easy | `Java` | 2026-12-22 |
 | 2060 | [Check if an Original String Exists Given Two Encoded Strings](problems/2060-Check-if-an-Original-String-Exists-Given-Two-Encoded-Strings) | 🟥 Hard | `Java` | 2026-12-21 |
 | 1678 | [Goal Parser Interpretation](problems/1678-Goal-Parser-Interpretation) | 🟩 Easy | `Java` | 2026-12-21 |
-| 620 | [Not Boring Movies](problems/0620-Not-Boring-Movies) | 🟩 Easy | `MySQL` | 2026-12-21 |
 
 <details>
 <summary><strong>🟩 Easy</strong> — 105 solved</summary>
@@ -236,12 +236,13 @@
 </details>
 
 <details>
-<summary><strong>🟥 Hard</strong> — 15 solved</summary>
+<summary><strong>🟥 Hard</strong> — 16 solved</summary>
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
 | 42 | [Trapping Rain Water](problems/0042-Trapping-Rain-Water) | 🟥 Hard | `Java` | 2026-12-07 |
 | 239 | [Sliding Window Maximum](problems/0239-Sliding-Window-Maximum) | 🟥 Hard | `Java` | 2026-12-10 |
+| 460 | [LFU Cache](problems/0460-LFU-Cache) | 🟥 Hard | `Java` | 2026-12-23 |
 | 1095 | [Find in Mountain Array](problems/1095-Find-in-Mountain-Array) | 🟥 Hard | `Java` | 2026-10-24 |
 | 1203 | [Sort Items by Groups Respecting Dependencies](problems/1203-Sort-Items-by-Groups-Respecting-Dependencies) | 🟥 Hard | `Java` | 2026-12-03 |
 | 1606 | [Find Servers That Handled Most Number of Requests](problems/1606-Find-Servers-That-Handled-Most-Number-of-Requests) | 🟥 Hard | `Java` | 2026-11-09 |
