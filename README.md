@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-195%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-107%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-72%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-16%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-196%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-108%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-72%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-16%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -33,6 +33,7 @@
 |:---:|:--------|:----------:|:--------:|:----:|
 | 2614 | [Prime In Diagonal](problems/2614-Prime-In-Diagonal) | 🟩 Easy | `Java` | 2026-12-23 |
 | 2262 | [Total Appeal of A String](problems/2262-Total-Appeal-of-A-String) | 🟥 Hard | `Java` | 2026-12-23 |
+| 2148 | [Count Elements With Strictly Smaller and Greater Elements ](problems/2148-Count-Elements-With-Strictly-Smaller-and-Greater-Elements) | 🟩 Easy | `Java` | 2026-12-23 |
 | 586 | [Customer Placing the Largest Number of Orders](problems/0586-Customer-Placing-the-Largest-Number-of-Orders) | 🟩 Easy | `MySQL` | 2026-12-23 |
 | 460 | [LFU Cache](problems/0460-LFU-Cache) | 🟥 Hard | `Java` | 2026-12-23 |
 | 3545 | [Minimum Deletions for At Most K Distinct Characters](problems/3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters) | 🟩 Easy | `Java` | 2026-12-22 |
@@ -40,10 +41,9 @@
 | 441 | [Arranging Coins](problems/0441-Arranging-Coins) | 🟩 Easy | `Java` | 2026-12-22 |
 | 383 | [Ransom Note](problems/0383-Ransom-Note) | 🟩 Easy | `Java` | 2026-12-22 |
 | 232 | [Implement Queue using Stacks](problems/0232-Implement-Queue-using-Stacks) | 🟩 Easy | `Java` | 2026-12-22 |
-| 225 | [Implement Stack using Queues](problems/0225-Implement-Stack-using-Queues) | 🟩 Easy | `Java` | 2026-12-22 |
 
 <details>
-<summary><strong>🟩 Easy</strong> — 107 solved</summary>
+<summary><strong>🟩 Easy</strong> — 108 solved</summary>
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
@@ -128,6 +128,7 @@
 | 2011 | [Final Value of Variable After Performing Operations](problems/2011-Final-Value-of-Variable-After-Performing-Operations) | 🟩 Easy | `Java` | 2026-11-23 |
 | 2027 | [Minimum Moves to Convert String](problems/2027-Minimum-Moves-to-Convert-String) | 🟩 Easy | `Java` | 2026-11-23 |
 | 2124 | [Check if All A's Appears Before All B's](problems/2124-Check-if-All-As-Appears-Before-All-Bs) | 🟩 Easy | `Java` | 2026-11-22 |
+| 2148 | [Count Elements With Strictly Smaller and Greater Elements ](problems/2148-Count-Elements-With-Strictly-Smaller-and-Greater-Elements) | 🟩 Easy | `Java` | 2026-12-23 |
 | 2169 | [Count Operations to Obtain Zero](problems/2169-Count-Operations-to-Obtain-Zero) | 🟩 Easy | `Java` | 2026-11-23 |
 | 2185 | [Counting Words With a Given Prefix](problems/2185-Counting-Words-With-a-Given-Prefix) | 🟩 Easy | `Java` | 2026-11-23 |
 | 2235 | [Add Two Integers](problems/2235-Add-Two-Integers) | 🟩 Easy | `Java` | 2026-11-23 |
