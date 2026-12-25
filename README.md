@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-197%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-108%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-73%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-16%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-198%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-108%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-74%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-16%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -31,6 +31,7 @@
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
+| 672 | [Bulb Switcher II](problems/0672-Bulb-Switcher-II) | 🟧 Medium | `Java` | 2026-12-25 |
 | 319 | [Bulb Switcher](problems/0319-Bulb-Switcher) | 🟧 Medium | `Java` | 2026-12-24 |
 | 2614 | [Prime In Diagonal](problems/2614-Prime-In-Diagonal) | 🟩 Easy | `Java` | 2026-12-23 |
 | 2262 | [Total Appeal of A String](problems/2262-Total-Appeal-of-A-String) | 🟥 Hard | `Java` | 2026-12-23 |
@@ -40,7 +41,6 @@
 | 3545 | [Minimum Deletions for At Most K Distinct Characters](problems/3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters) | 🟩 Easy | `Java` | 2026-12-22 |
 | 1108 | [Defanging an IP Address](problems/1108-Defanging-an-IP-Address) | 🟩 Easy | `Java` | 2026-12-22 |
 | 441 | [Arranging Coins](problems/0441-Arranging-Coins) | 🟩 Easy | `Java` | 2026-12-22 |
-| 383 | [Ransom Note](problems/0383-Ransom-Note) | 🟩 Easy | `Java` | 2026-12-22 |
 
 <details>
 <summary><strong>🟩 Easy</strong> — 108 solved</summary>
@@ -159,7 +159,7 @@
 </details>
 
 <details>
-<summary><strong>🟧 Medium</strong> — 73 solved</summary>
+<summary><strong>🟧 Medium</strong> — 74 solved</summary>
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
@@ -200,6 +200,7 @@
 | 462 | [Minimum Moves to Equal Array Elements II](problems/0462-Minimum-Moves-to-Equal-Array-Elements-II) | 🟧 Medium | `Java` | 2026-11-02 |
 | 503 | [Next Greater Element II](problems/0503-Next-Greater-Element-II) | 🟧 Medium | `Java` | 2026-11-17 |
 | 622 | [Design Circular Queue](problems/0622-Design-Circular-Queue) | 🟧 Medium | `Java` | 2026-12-10 |
+| 672 | [Bulb Switcher II](problems/0672-Bulb-Switcher-II) | 🟧 Medium | `Java` | 2026-12-25 |
 | 739 | [Daily Temperatures](problems/0739-Daily-Temperatures) | 🟧 Medium | `Java` | 2026-11-18 |
 | 763 | [Partition Labels](problems/0763-Partition-Labels) | 🟧 Medium | `Java` | 2026-12-03 |
 | 779 | [K-th Symbol in Grammar](problems/0779-K-th-Symbol-in-Grammar) | 🟧 Medium | `Java` | 2026-12-20 |
