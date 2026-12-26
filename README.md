@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-199%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-109%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-74%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-16%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-200%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-110%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-74%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-16%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -31,6 +31,7 @@
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
+| 3842 | [Toggle Light Bulbs](problems/3842-Toggle-Light-Bulbs) | 🟩 Easy | `Java` | 2026-12-26 |
 | 595 | [Big Countries](problems/0595-Big-Countries) | 🟩 Easy | `MySQL` | 2026-12-26 |
 | 672 | [Bulb Switcher II](problems/0672-Bulb-Switcher-II) | 🟧 Medium | `Java` | 2026-12-25 |
 | 319 | [Bulb Switcher](problems/0319-Bulb-Switcher) | 🟧 Medium | `Java` | 2026-12-24 |
@@ -40,10 +41,9 @@
 | 586 | [Customer Placing the Largest Number of Orders](problems/0586-Customer-Placing-the-Largest-Number-of-Orders) | 🟩 Easy | `MySQL` | 2026-12-23 |
 | 460 | [LFU Cache](problems/0460-LFU-Cache) | 🟥 Hard | `Java` | 2026-12-23 |
 | 3545 | [Minimum Deletions for At Most K Distinct Characters](problems/3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters) | 🟩 Easy | `Java` | 2026-12-22 |
-| 1108 | [Defanging an IP Address](problems/1108-Defanging-an-IP-Address) | 🟩 Easy | `Java` | 2026-12-22 |
 
 <details>
-<summary><strong>🟩 Easy</strong> — 109 solved</summary>
+<summary><strong>🟩 Easy</strong> — 110 solved</summary>
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
@@ -155,6 +155,7 @@
 | 3498 | [Reverse Degree of a String](problems/3498-Reverse-Degree-of-a-String) | 🟩 Easy | `Java` | 2026-11-24 |
 | 3545 | [Minimum Deletions for At Most K Distinct Characters](problems/3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters) | 🟩 Easy | `Java` | 2026-12-22 |
 | 3736 | [Minimum Moves to Equal Array Elements III](problems/3736-Minimum-Moves-to-Equal-Array-Elements-III) | 🟩 Easy | `Java` | 2026-11-03 |
+| 3842 | [Toggle Light Bulbs](problems/3842-Toggle-Light-Bulbs) | 🟩 Easy | `Java` | 2026-12-26 |
 | 3884 | [First Matching Character From Both Ends](problems/3884-First-Matching-Character-From-Both-Ends) | 🟩 Easy | `Java` | 2026-12-04 |
 
 </details>
