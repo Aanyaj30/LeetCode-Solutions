@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-201%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-110%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-75%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-16%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-202%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-111%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-75%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-16%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -32,6 +32,7 @@
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
 | 3842 | [Toggle Light Bulbs](problems/3842-Toggle-Light-Bulbs) | 🟩 Easy | `Java` | 2026-12-26 |
+| 596 | [Classes With at Least 5 Students](problems/0596-Classes-With-at-Least-5-Students) | 🟩 Easy | `MySQL` | 2026-12-26 |
 | 595 | [Big Countries](problems/0595-Big-Countries) | 🟩 Easy | `MySQL` | 2026-12-26 |
 | 229 | [Majority Element II](problems/0229-Majority-Element-II) | 🟧 Medium | `Java` | 2026-12-26 |
 | 672 | [Bulb Switcher II](problems/0672-Bulb-Switcher-II) | 🟧 Medium | `Java` | 2026-12-25 |
@@ -40,10 +41,9 @@
 | 2262 | [Total Appeal of A String](problems/2262-Total-Appeal-of-A-String) | 🟥 Hard | `Java` | 2026-12-23 |
 | 2148 | [Count Elements With Strictly Smaller and Greater Elements ](problems/2148-Count-Elements-With-Strictly-Smaller-and-Greater-Elements) | 🟩 Easy | `Java` | 2026-12-23 |
 | 586 | [Customer Placing the Largest Number of Orders](problems/0586-Customer-Placing-the-Largest-Number-of-Orders) | 🟩 Easy | `MySQL` | 2026-12-23 |
-| 460 | [LFU Cache](problems/0460-LFU-Cache) | 🟥 Hard | `Java` | 2026-12-23 |
 
 <details>
-<summary><strong>🟩 Easy</strong> — 110 solved</summary>
+<summary><strong>🟩 Easy</strong> — 111 solved</summary>
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
@@ -89,6 +89,7 @@
 | 584 | [Find Customer Referee](problems/0584-Find-Customer-Referee) | 🟩 Easy | `MySQL` | 2026-12-21 |
 | 586 | [Customer Placing the Largest Number of Orders](problems/0586-Customer-Placing-the-Largest-Number-of-Orders) | 🟩 Easy | `MySQL` | 2026-12-23 |
 | 595 | [Big Countries](problems/0595-Big-Countries) | 🟩 Easy | `MySQL` | 2026-12-26 |
+| 596 | [Classes With at Least 5 Students](problems/0596-Classes-With-at-Least-5-Students) | 🟩 Easy | `MySQL` | 2026-12-26 |
 | 605 | [Can Place Flowers](problems/0605-Can-Place-Flowers) | 🟩 Easy | `Java` | 2026-11-28 |
 | 620 | [Not Boring Movies](problems/0620-Not-Boring-Movies) | 🟩 Easy | `MySQL` | 2026-12-21 |
 | 628 | [Maximum Product of Three Numbers](problems/0628-Maximum-Product-of-Three-Numbers) | 🟩 Easy | `Java` | 2026-12-02 |
