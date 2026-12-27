@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-204%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-113%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-75%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-16%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-205%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-114%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-75%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-16%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -33,6 +33,7 @@
 |:---:|:--------|:----------:|:--------:|:----:|
 | 3894 | [Traffic Signal Color](problems/3894-Traffic-Signal-Color) | 🟩 Easy | `Java` | 2026-12-27 |
 | 3146 | [Permutation Difference between Two Strings](problems/3146-Permutation-Difference-between-Two-Strings) | 🟩 Easy | `Java` | 2026-12-27 |
+| 121 | [Best Time to Buy and Sell Stock](problems/0121-Best-Time-to-Buy-and-Sell-Stock) | 🟩 Easy | `Java` | 2026-12-27 |
 | 3842 | [Toggle Light Bulbs](problems/3842-Toggle-Light-Bulbs) | 🟩 Easy | `Java` | 2026-12-26 |
 | 596 | [Classes With at Least 5 Students](problems/0596-Classes-With-at-Least-5-Students) | 🟩 Easy | `MySQL` | 2026-12-26 |
 | 595 | [Big Countries](problems/0595-Big-Countries) | 🟩 Easy | `MySQL` | 2026-12-26 |
@@ -40,10 +41,9 @@
 | 672 | [Bulb Switcher II](problems/0672-Bulb-Switcher-II) | 🟧 Medium | `Java` | 2026-12-25 |
 | 319 | [Bulb Switcher](problems/0319-Bulb-Switcher) | 🟧 Medium | `Java` | 2026-12-24 |
 | 2614 | [Prime In Diagonal](problems/2614-Prime-In-Diagonal) | 🟩 Easy | `Java` | 2026-12-23 |
-| 2262 | [Total Appeal of A String](problems/2262-Total-Appeal-of-A-String) | 🟥 Hard | `Java` | 2026-12-23 |
 
 <details>
-<summary><strong>🟩 Easy</strong> — 113 solved</summary>
+<summary><strong>🟩 Easy</strong> — 114 solved</summary>
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
@@ -56,6 +56,7 @@
 | 83 | [Remove Duplicates from Sorted List](problems/0083-Remove-Duplicates-from-Sorted-List) | 🟩 Easy | `Java` | 2026-10-31 |
 | 88 | [Merge Sorted Array](problems/0088-Merge-Sorted-Array) | 🟩 Easy | `Java` | 2026-12-03 |
 | 94 | [Binary Tree Inorder Traversal](problems/0094-Binary-Tree-Inorder-Traversal) | 🟩 Easy | `Java` | 2026-12-04 |
+| 121 | [Best Time to Buy and Sell Stock](problems/0121-Best-Time-to-Buy-and-Sell-Stock) | 🟩 Easy | `Java` | 2026-12-27 |
 | 141 | [Linked List Cycle](problems/0141-Linked-List-Cycle) | 🟩 Easy | `Java` | 2026-10-31 |
 | 144 | [Binary Tree Preorder Traversal](problems/0144-Binary-Tree-Preorder-Traversal) | 🟩 Easy | `Java` | 2026-12-04 |
 | 145 | [Binary Tree Postorder Traversal](problems/0145-Binary-Tree-Postorder-Traversal) | 🟩 Easy | `Java` | 2026-12-04 |
