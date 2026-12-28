@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-211%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-114%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-81%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-16%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-212%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-114%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-82%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-16%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -32,6 +32,7 @@
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
 | 3964 | [Minimum Lights to Illuminate a Road](problems/3964-Minimum-Lights-to-Illuminate-a-Road) | 🟧 Medium | `Java` | 2026-12-28 |
+| 923 | [3Sum With Multiplicity](problems/0923-3Sum-With-Multiplicity) | 🟧 Medium | `Java` | 2026-12-28 |
 | 454 | [4Sum II](problems/0454-4Sum-II) | 🟧 Medium | `Java` | 2026-12-28 |
 | 18 | [4Sum](problems/0018-4Sum) | 🟧 Medium | `Java` | 2026-12-28 |
 | 16 | [3Sum Closest](problems/0016-3Sum-Closest) | 🟧 Medium | `Java` | 2026-12-28 |
@@ -40,7 +41,6 @@
 | 3146 | [Permutation Difference between Two Strings](problems/3146-Permutation-Difference-between-Two-Strings) | 🟩 Easy | `Java` | 2026-12-27 |
 | 122 | [Best Time to Buy and Sell Stock II](problems/0122-Best-Time-to-Buy-and-Sell-Stock-II) | 🟧 Medium | `Java` | 2026-12-27 |
 | 121 | [Best Time to Buy and Sell Stock](problems/0121-Best-Time-to-Buy-and-Sell-Stock) | 🟩 Easy | `Java` | 2026-12-27 |
-| 3842 | [Toggle Light Bulbs](problems/3842-Toggle-Light-Bulbs) | 🟩 Easy | `Java` | 2026-12-26 |
 
 <details>
 <summary><strong>🟩 Easy</strong> — 114 solved</summary>
@@ -165,7 +165,7 @@
 </details>
 
 <details>
-<summary><strong>🟧 Medium</strong> — 81 solved</summary>
+<summary><strong>🟧 Medium</strong> — 82 solved</summary>
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
@@ -218,6 +218,7 @@
 | 779 | [K-th Symbol in Grammar](problems/0779-K-th-Symbol-in-Grammar) | 🟧 Medium | `Java` | 2026-12-20 |
 | 875 | [Koko Eating Bananas](problems/0875-Koko-Eating-Bananas) | 🟧 Medium | `Java` | 2026-10-27 |
 | 921 | [Minimum Add to Make Parentheses Valid](problems/0921-Minimum-Add-to-Make-Parentheses-Valid) | 🟧 Medium | `Java` | 2026-11-16 |
+| 923 | [3Sum With Multiplicity](problems/0923-3Sum-With-Multiplicity) | 🟧 Medium | `Java` | 2026-12-28 |
 | 950 | [Reveal Cards In Increasing Order](problems/0950-Reveal-Cards-In-Increasing-Order) | 🟧 Medium | `Java` | 2026-12-20 |
 | 1011 | [Capacity To Ship Packages Within D Days](problems/1011-Capacity-To-Ship-Packages-Within-D-Days) | 🟧 Medium | `Java` | 2026-10-25 |
 | 1015 | [Smallest Integer Divisible by K](problems/1015-Smallest-Integer-Divisible-by-K) | 🟧 Medium | `Java` | 2026-12-20 |
