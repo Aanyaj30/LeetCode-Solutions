@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-210%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-114%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-80%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-16%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-211%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-114%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-81%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-16%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -32,6 +32,7 @@
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
 | 3964 | [Minimum Lights to Illuminate a Road](problems/3964-Minimum-Lights-to-Illuminate-a-Road) | 🟧 Medium | `Java` | 2026-12-28 |
+| 454 | [4Sum II](problems/0454-4Sum-II) | 🟧 Medium | `Java` | 2026-12-28 |
 | 18 | [4Sum](problems/0018-4Sum) | 🟧 Medium | `Java` | 2026-12-28 |
 | 16 | [3Sum Closest](problems/0016-3Sum-Closest) | 🟧 Medium | `Java` | 2026-12-28 |
 | 15 | [3Sum](problems/0015-3Sum) | 🟧 Medium | `Java` | 2026-12-28 |
@@ -40,7 +41,6 @@
 | 122 | [Best Time to Buy and Sell Stock II](problems/0122-Best-Time-to-Buy-and-Sell-Stock-II) | 🟧 Medium | `Java` | 2026-12-27 |
 | 121 | [Best Time to Buy and Sell Stock](problems/0121-Best-Time-to-Buy-and-Sell-Stock) | 🟩 Easy | `Java` | 2026-12-27 |
 | 3842 | [Toggle Light Bulbs](problems/3842-Toggle-Light-Bulbs) | 🟩 Easy | `Java` | 2026-12-26 |
-| 596 | [Classes With at Least 5 Students](problems/0596-Classes-With-at-Least-5-Students) | 🟩 Easy | `MySQL` | 2026-12-26 |
 
 <details>
 <summary><strong>🟩 Easy</strong> — 114 solved</summary>
@@ -165,7 +165,7 @@
 </details>
 
 <details>
-<summary><strong>🟧 Medium</strong> — 80 solved</summary>
+<summary><strong>🟧 Medium</strong> — 81 solved</summary>
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
@@ -208,6 +208,7 @@
 | 443 | [String Compression](problems/0443-String-Compression) | 🟧 Medium | `Java` | 2026-12-03 |
 | 445 | [Add Two Numbers II](problems/0445-Add-Two-Numbers-II) | 🟧 Medium | `Java` | 2026-10-31 |
 | 453 | [Minimum Moves to Equal Array Elements](problems/0453-Minimum-Moves-to-Equal-Array-Elements) | 🟧 Medium | `Java` | 2026-11-01 |
+| 454 | [4Sum II](problems/0454-4Sum-II) | 🟧 Medium | `Java` | 2026-12-28 |
 | 462 | [Minimum Moves to Equal Array Elements II](problems/0462-Minimum-Moves-to-Equal-Array-Elements-II) | 🟧 Medium | `Java` | 2026-11-02 |
 | 503 | [Next Greater Element II](problems/0503-Next-Greater-Element-II) | 🟧 Medium | `Java` | 2026-11-17 |
 | 622 | [Design Circular Queue](problems/0622-Design-Circular-Queue) | 🟧 Medium | `Java` | 2026-12-10 |
