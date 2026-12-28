@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-212%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-114%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-82%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-16%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-213%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-115%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-82%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-16%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -32,6 +32,7 @@
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
 | 3964 | [Minimum Lights to Illuminate a Road](problems/3964-Minimum-Lights-to-Illuminate-a-Road) | 🟧 Medium | `Java` | 2026-12-28 |
+| 1148 | [Article Views I](problems/1148-Article-Views-I) | 🟩 Easy | `MySQL` | 2026-12-28 |
 | 923 | [3Sum With Multiplicity](problems/0923-3Sum-With-Multiplicity) | 🟧 Medium | `Java` | 2026-12-28 |
 | 454 | [4Sum II](problems/0454-4Sum-II) | 🟧 Medium | `Java` | 2026-12-28 |
 | 18 | [4Sum](problems/0018-4Sum) | 🟧 Medium | `Java` | 2026-12-28 |
@@ -40,10 +41,9 @@
 | 3894 | [Traffic Signal Color](problems/3894-Traffic-Signal-Color) | 🟩 Easy | `Java` | 2026-12-27 |
 | 3146 | [Permutation Difference between Two Strings](problems/3146-Permutation-Difference-between-Two-Strings) | 🟩 Easy | `Java` | 2026-12-27 |
 | 122 | [Best Time to Buy and Sell Stock II](problems/0122-Best-Time-to-Buy-and-Sell-Stock-II) | 🟧 Medium | `Java` | 2026-12-27 |
-| 121 | [Best Time to Buy and Sell Stock](problems/0121-Best-Time-to-Buy-and-Sell-Stock) | 🟩 Easy | `Java` | 2026-12-27 |
 
 <details>
-<summary><strong>🟩 Easy</strong> — 114 solved</summary>
+<summary><strong>🟩 Easy</strong> — 115 solved</summary>
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
@@ -105,6 +105,7 @@
 | 1047 | [Remove All Adjacent Duplicates In String](problems/1047-Remove-All-Adjacent-Duplicates-In-String) | 🟩 Easy | `Java` | 2026-11-17 |
 | 1071 | [Greatest Common Divisor of Strings](problems/1071-Greatest-Common-Divisor-of-Strings) | 🟩 Easy | `Java` | 2026-11-29 |
 | 1108 | [Defanging an IP Address](problems/1108-Defanging-an-IP-Address) | 🟩 Easy | `Java` | 2026-12-22 |
+| 1148 | [Article Views I](problems/1148-Article-Views-I) | 🟩 Easy | `MySQL` | 2026-12-28 |
 | 1232 | [Check If It Is a Straight Line](problems/1232-Check-If-It-Is-a-Straight-Line) | 🟩 Easy | `Java` | 2026-12-02 |
 | 1281 | [Subtract the Product and Sum of Digits of an Integer](problems/1281-Subtract-the-Product-and-Sum-of-Digits-of-an-Integer) | 🟩 Easy | `Java` | 2026-11-27 |
 | 1295 | [Find Numbers with Even Number of Digits](problems/1295-Find-Numbers-with-Even-Number-of-Digits) | 🟩 Easy | `Java` | 2026-11-27 |
