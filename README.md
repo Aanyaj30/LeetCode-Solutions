@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-213%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-115%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-82%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-16%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-214%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-115%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-83%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-16%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -31,6 +31,7 @@
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
+| 36 | [Valid Sudoku](problems/0036-Valid-Sudoku) | 🟧 Medium | `Java` | 2026-12-29 |
 | 3964 | [Minimum Lights to Illuminate a Road](problems/3964-Minimum-Lights-to-Illuminate-a-Road) | 🟧 Medium | `Java` | 2026-12-28 |
 | 1148 | [Article Views I](problems/1148-Article-Views-I) | 🟩 Easy | `MySQL` | 2026-12-28 |
 | 923 | [3Sum With Multiplicity](problems/0923-3Sum-With-Multiplicity) | 🟧 Medium | `Java` | 2026-12-28 |
@@ -40,7 +41,6 @@
 | 15 | [3Sum](problems/0015-3Sum) | 🟧 Medium | `Java` | 2026-12-28 |
 | 3894 | [Traffic Signal Color](problems/3894-Traffic-Signal-Color) | 🟩 Easy | `Java` | 2026-12-27 |
 | 3146 | [Permutation Difference between Two Strings](problems/3146-Permutation-Difference-between-Two-Strings) | 🟩 Easy | `Java` | 2026-12-27 |
-| 122 | [Best Time to Buy and Sell Stock II](problems/0122-Best-Time-to-Buy-and-Sell-Stock-II) | 🟧 Medium | `Java` | 2026-12-27 |
 
 <details>
 <summary><strong>🟩 Easy</strong> — 115 solved</summary>
@@ -166,7 +166,7 @@
 </details>
 
 <details>
-<summary><strong>🟧 Medium</strong> — 82 solved</summary>
+<summary><strong>🟧 Medium</strong> — 83 solved</summary>
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
@@ -182,6 +182,7 @@
 | 24 | [Swap Nodes in Pairs](problems/0024-Swap-Nodes-in-Pairs) | 🟧 Medium | `Java` | 2026-10-31 |
 | 29 | [Divide Two Integers](problems/0029-Divide-Two-Integers) | 🟧 Medium | `Java` | 2026-12-08 |
 | 34 | [Find First and Last Position of Element in Sorted Array](problems/0034-Find-First-and-Last-Position-of-Element-in-Sorted-Array) | 🟧 Medium | `Java` | 2026-10-25 |
+| 36 | [Valid Sudoku](problems/0036-Valid-Sudoku) | 🟧 Medium | `Java` | 2026-12-29 |
 | 46 | [Permutations](problems/0046-Permutations) | 🟧 Medium | `Java` | 2026-12-20 |
 | 53 | [Maximum Subarray](problems/0053-Maximum-Subarray) | 🟧 Medium | `Java` | 2026-11-15 |
 | 56 | [Merge Intervals](problems/0056-Merge-Intervals) | 🟧 Medium | `Java` | 2026-10-28 |
