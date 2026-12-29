@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-216%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-115%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-83%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-18%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-217%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-115%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-83%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-19%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -31,6 +31,7 @@
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
+| 52 | [N-Queens II](problems/0052-N-Queens-II) | 🟥 Hard | `Java` | 2026-12-29 |
 | 51 | [N-Queens](problems/0051-N-Queens) | 🟥 Hard | `Java` | 2026-12-29 |
 | 37 | [Sudoku Solver](problems/0037-Sudoku-Solver) | 🟥 Hard | `Java` | 2026-12-29 |
 | 36 | [Valid Sudoku](problems/0036-Valid-Sudoku) | 🟧 Medium | `Java` | 2026-12-29 |
@@ -40,7 +41,6 @@
 | 454 | [4Sum II](problems/0454-4Sum-II) | 🟧 Medium | `Java` | 2026-12-28 |
 | 18 | [4Sum](problems/0018-4Sum) | 🟧 Medium | `Java` | 2026-12-28 |
 | 16 | [3Sum Closest](problems/0016-3Sum-Closest) | 🟧 Medium | `Java` | 2026-12-28 |
-| 15 | [3Sum](problems/0015-3Sum) | 🟧 Medium | `Java` | 2026-12-28 |
 
 <details>
 <summary><strong>🟩 Easy</strong> — 115 solved</summary>
@@ -257,13 +257,14 @@
 </details>
 
 <details>
-<summary><strong>🟥 Hard</strong> — 18 solved</summary>
+<summary><strong>🟥 Hard</strong> — 19 solved</summary>
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
 | 37 | [Sudoku Solver](problems/0037-Sudoku-Solver) | 🟥 Hard | `Java` | 2026-12-29 |
 | 42 | [Trapping Rain Water](problems/0042-Trapping-Rain-Water) | 🟥 Hard | `Java` | 2026-12-07 |
 | 51 | [N-Queens](problems/0051-N-Queens) | 🟥 Hard | `Java` | 2026-12-29 |
+| 52 | [N-Queens II](problems/0052-N-Queens-II) | 🟥 Hard | `Java` | 2026-12-29 |
 | 239 | [Sliding Window Maximum](problems/0239-Sliding-Window-Maximum) | 🟥 Hard | `Java` | 2026-12-10 |
 | 460 | [LFU Cache](problems/0460-LFU-Cache) | 🟥 Hard | `Java` | 2026-12-23 |
 | 1095 | [Find in Mountain Array](problems/1095-Find-in-Mountain-Array) | 🟥 Hard | `Java` | 2026-10-24 |
