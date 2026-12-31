@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-219%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-117%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-83%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-19%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-220%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-117%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-84%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-19%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -31,6 +31,7 @@
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
+| 2443 | [Sum of Number and Its Reverse](problems/2443-Sum-of-Number-and-Its-Reverse) | 🟧 Medium | `Java` | 2026-12-31 |
 | 1791 | [Find Center of Star Graph](problems/1791-Find-Center-of-Star-Graph) | 🟩 Easy | `Java` | 2026-12-31 |
 | 2053 | [Kth Distinct String in an Array](problems/2053-Kth-Distinct-String-in-an-Array) | 🟩 Easy | `Java` | 2026-12-30 |
 | 52 | [N-Queens II](problems/0052-N-Queens-II) | 🟥 Hard | `Java` | 2026-12-29 |
@@ -40,7 +41,6 @@
 | 3964 | [Minimum Lights to Illuminate a Road](problems/3964-Minimum-Lights-to-Illuminate-a-Road) | 🟧 Medium | `Java` | 2026-12-28 |
 | 1148 | [Article Views I](problems/1148-Article-Views-I) | 🟩 Easy | `MySQL` | 2026-12-28 |
 | 923 | [3Sum With Multiplicity](problems/0923-3Sum-With-Multiplicity) | 🟧 Medium | `Java` | 2026-12-28 |
-| 454 | [4Sum II](problems/0454-4Sum-II) | 🟧 Medium | `Java` | 2026-12-28 |
 
 <details>
 <summary><strong>🟩 Easy</strong> — 117 solved</summary>
@@ -168,7 +168,7 @@
 </details>
 
 <details>
-<summary><strong>🟧 Medium</strong> — 83 solved</summary>
+<summary><strong>🟧 Medium</strong> — 84 solved</summary>
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
@@ -242,6 +242,7 @@
 | 2104 | [Sum of Subarray Ranges](problems/2104-Sum-of-Subarray-Ranges) | 🟧 Medium | `Java` | 2026-12-20 |
 | 2256 | [Minimum Average Difference](problems/2256-Minimum-Average-Difference) | 🟧 Medium | `Java` | 2026-12-08 |
 | 2295 | [Replace Elements in an Array](problems/2295-Replace-Elements-in-an-Array) | 🟧 Medium | `Java` | 2026-12-10 |
+| 2443 | [Sum of Number and Its Reverse](problems/2443-Sum-of-Number-and-Its-Reverse) | 🟧 Medium | `Java` | 2026-12-31 |
 | 2567 | [Minimum Score by Changing Two Elements](problems/2567-Minimum-Score-by-Changing-Two-Elements) | 🟧 Medium | `Java` | 2026-11-19 |
 | 2747 | [Count Zero Request Servers](problems/2747-Count-Zero-Request-Servers) | 🟧 Medium | `Java` | 2026-11-06 |
 | 2914 | [Minimum Number of Changes to Make Binary String Beautiful](problems/2914-Minimum-Number-of-Changes-to-Make-Binary-String-Beautiful) | 🟧 Medium | `Java` | 2026-11-18 |
