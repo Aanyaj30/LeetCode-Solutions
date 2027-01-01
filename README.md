@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-223%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-119%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-85%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-19%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-224%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-120%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-85%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-19%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -32,6 +32,7 @@
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
 | 326 | [Power of Three](problems/0326-Power-of-Three) | 🟩 Easy | `Java` | 2027-01-01 |
+| 278 | [First Bad Version](problems/0278-First-Bad-Version) | 🟩 Easy | `Java` | 2027-01-01 |
 | 231 | [Power of Two](problems/0231-Power-of-Two) | 🟩 Easy | `Java` | 2027-01-01 |
 | 2443 | [Sum of Number and Its Reverse](problems/2443-Sum-of-Number-and-Its-Reverse) | 🟧 Medium | `Java` | 2026-12-31 |
 | 1791 | [Find Center of Star Graph](problems/1791-Find-Center-of-Star-Graph) | 🟩 Easy | `Java` | 2026-12-31 |
@@ -40,10 +41,9 @@
 | 52 | [N-Queens II](problems/0052-N-Queens-II) | 🟥 Hard | `Java` | 2026-12-29 |
 | 51 | [N-Queens](problems/0051-N-Queens) | 🟥 Hard | `Java` | 2026-12-29 |
 | 37 | [Sudoku Solver](problems/0037-Sudoku-Solver) | 🟥 Hard | `Java` | 2026-12-29 |
-| 36 | [Valid Sudoku](problems/0036-Valid-Sudoku) | 🟧 Medium | `Java` | 2026-12-29 |
 
 <details>
-<summary><strong>🟩 Easy</strong> — 119 solved</summary>
+<summary><strong>🟩 Easy</strong> — 120 solved</summary>
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
@@ -72,6 +72,7 @@
 | 234 | [Palindrome Linked List](problems/0234-Palindrome-Linked-List) | 🟩 Easy | `Java` | 2026-10-30 |
 | 258 | [Add Digits](problems/0258-Add-Digits) | 🟩 Easy | `Java` | 2026-12-02 |
 | 263 | [Ugly Number](problems/0263-Ugly-Number) | 🟩 Easy | `Java` | 2026-12-20 |
+| 278 | [First Bad Version](problems/0278-First-Bad-Version) | 🟩 Easy | `Java` | 2027-01-01 |
 | 283 | [Move Zeroes](problems/0283-Move-Zeroes) | 🟩 Easy | `Java` | 2026-12-03 |
 | 292 | [Nim Game](problems/0292-Nim-Game) | 🟩 Easy | `Java` | 2026-12-02 |
 | 303 | [Range Sum Query - Immutable](problems/0303-Range-Sum-Query---Immutable) | 🟩 Easy | `Java` | 2026-12-06 |
