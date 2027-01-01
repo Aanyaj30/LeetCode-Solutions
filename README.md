@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-221%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-117%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-85%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-19%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-222%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-118%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-85%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-19%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -31,6 +31,7 @@
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
+| 231 | [Power of Two](problems/0231-Power-of-Two) | 🟩 Easy | `Java` | 2027-01-01 |
 | 2443 | [Sum of Number and Its Reverse](problems/2443-Sum-of-Number-and-Its-Reverse) | 🟧 Medium | `Java` | 2026-12-31 |
 | 1791 | [Find Center of Star Graph](problems/1791-Find-Center-of-Star-Graph) | 🟩 Easy | `Java` | 2026-12-31 |
 | 150 | [Evaluate Reverse Polish Notation](problems/0150-Evaluate-Reverse-Polish-Notation) | 🟧 Medium | `Java` | 2026-12-31 |
@@ -40,10 +41,9 @@
 | 37 | [Sudoku Solver](problems/0037-Sudoku-Solver) | 🟥 Hard | `Java` | 2026-12-29 |
 | 36 | [Valid Sudoku](problems/0036-Valid-Sudoku) | 🟧 Medium | `Java` | 2026-12-29 |
 | 3964 | [Minimum Lights to Illuminate a Road](problems/3964-Minimum-Lights-to-Illuminate-a-Road) | 🟧 Medium | `Java` | 2026-12-28 |
-| 1148 | [Article Views I](problems/1148-Article-Views-I) | 🟩 Easy | `MySQL` | 2026-12-28 |
 
 <details>
-<summary><strong>🟩 Easy</strong> — 117 solved</summary>
+<summary><strong>🟩 Easy</strong> — 118 solved</summary>
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
@@ -67,6 +67,7 @@
 | 206 | [Reverse Linked List](problems/0206-Reverse-Linked-List) | 🟩 Easy | `Java` | 2026-10-31 |
 | 217 | [Contains Duplicate](problems/0217-Contains-Duplicate) | 🟩 Easy | `Java` | 2026-11-05 |
 | 225 | [Implement Stack using Queues](problems/0225-Implement-Stack-using-Queues) | 🟩 Easy | `Java` | 2026-12-22 |
+| 231 | [Power of Two](problems/0231-Power-of-Two) | 🟩 Easy | `Java` | 2027-01-01 |
 | 232 | [Implement Queue using Stacks](problems/0232-Implement-Queue-using-Stacks) | 🟩 Easy | `Java` | 2026-12-22 |
 | 234 | [Palindrome Linked List](problems/0234-Palindrome-Linked-List) | 🟩 Easy | `Java` | 2026-10-30 |
 | 258 | [Add Digits](problems/0258-Add-Digits) | 🟩 Easy | `Java` | 2026-12-02 |
