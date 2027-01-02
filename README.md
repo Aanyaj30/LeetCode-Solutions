@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-227%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-121%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-87%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-19%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-228%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-121%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-87%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-20%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -33,6 +33,7 @@
 |:---:|:--------|:----------:|:--------:|:----:|
 | 1614 | [Maximum Nesting Depth of the Parentheses](problems/1614-Maximum-Nesting-Depth-of-the-Parentheses) | 🟩 Easy | `Java` | 2027-01-02 |
 | 856 | [Score of Parentheses](problems/0856-Score-of-Parentheses) | 🟧 Medium | `Java` | 2027-01-02 |
+| 32 | [Longest Valid Parentheses](problems/0032-Longest-Valid-Parentheses) | 🟥 Hard | `Java` | 2027-01-02 |
 | 735 | [Asteroid Collision](problems/0735-Asteroid-Collision) | 🟧 Medium | `Java` | 2027-01-01 |
 | 326 | [Power of Three](problems/0326-Power-of-Three) | 🟩 Easy | `Java` | 2027-01-01 |
 | 278 | [First Bad Version](problems/0278-First-Bad-Version) | 🟩 Easy | `Java` | 2027-01-01 |
@@ -40,7 +41,6 @@
 | 2443 | [Sum of Number and Its Reverse](problems/2443-Sum-of-Number-and-Its-Reverse) | 🟧 Medium | `Java` | 2026-12-31 |
 | 1791 | [Find Center of Star Graph](problems/1791-Find-Center-of-Star-Graph) | 🟩 Easy | `Java` | 2026-12-31 |
 | 150 | [Evaluate Reverse Polish Notation](problems/0150-Evaluate-Reverse-Polish-Notation) | 🟧 Medium | `Java` | 2026-12-31 |
-| 2053 | [Kth Distinct String in an Array](problems/2053-Kth-Distinct-String-in-an-Array) | 🟩 Easy | `Java` | 2026-12-30 |
 
 <details>
 <summary><strong>🟩 Easy</strong> — 121 solved</summary>
@@ -267,10 +267,11 @@
 </details>
 
 <details>
-<summary><strong>🟥 Hard</strong> — 19 solved</summary>
+<summary><strong>🟥 Hard</strong> — 20 solved</summary>
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
+| 32 | [Longest Valid Parentheses](problems/0032-Longest-Valid-Parentheses) | 🟥 Hard | `Java` | 2027-01-02 |
 | 37 | [Sudoku Solver](problems/0037-Sudoku-Solver) | 🟥 Hard | `Java` | 2026-12-29 |
 | 42 | [Trapping Rain Water](problems/0042-Trapping-Rain-Water) | 🟥 Hard | `Java` | 2026-12-07 |
 | 51 | [N-Queens](problems/0051-N-Queens) | 🟥 Hard | `Java` | 2026-12-29 |
